@@ -1,0 +1,2852 @@
+[
+  {
+    "id": 1,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 상품을 매입하는 과정에서 매입운임을 현금으로 지급하였다. 매입운임에 대한 올바른 회계처리는?\nA) 운반비로 회계처리하고, 판매비와관리비로 분류한다.\nB) 상품의 취득원가에 가산한다.\nC) 총상품매입액에서 차감한다.\nD) 운반비로 회계처리하고, 영업외비용으로 분류한다.\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "B",
+    "gold_text": "상품의 취득원가에 가산한다.",
+    "original_question": "상품을 매입하는 과정에서 매입운임을 현금으로 지급하였다. 매입운임에 대한 올바른 회계처리는?"
+  },
+  {
+    "id": 2,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n의료 전달체계의 목적이 아닌 것은?\nA) 건강보험의 재정 안정 도모\nB) 의료자원의 효율적 이용\nC) 고급화된 의료 서비스 제공 촉진\nD) 지역 및 의료기관 간의 균형적인 발전 도모",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "고급화된 의료 서비스 제공 촉진",
+    "original_question": "의료 전달체계의 목적이 아닌 것은?"
+  },
+  {
+    "id": 3,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 듀발(Duvall)의 가족생활주기 중 진수기 가족이 성취해야 하는 발달과 업은?\nA) 가족계획\nB) 은퇴와 노화에 대한 적응\nC) 자녀의 사회화와 학업성취 격려\nD) 자녀의 출가에 따른 부모 역할 적응",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "자녀의 출가에 따른 부모 역할 적응",
+    "original_question": "듀발(Duvall)의 가족생활주기 중 진수기 가족이 성취해야 하는 발달과 업은?"
+  },
+  {
+    "id": 4,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n다음 정책을 시행한 국왕의 재위 기간에 있었던 사실로 옳은 것은? ○불교를 수용하였다 .○태학을 설립하였다 .\nA) 율령을 반포하였다 .\nB) 이사부가 우산국을 복 속시켰다 .\nC) 관산성 전투에서 성왕이 전사하였다 .\nD) 국내 성에서 평양으로 도읍을 옮겼다 .",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "율령을 반포하였다 .",
+    "original_question": "다음 정책을 시행한 국왕의 재위 기간에 있었던 사실로 옳은 것은? ○불교를 수용하였다 .○태학을 설립하였다 ."
+  },
+  {
+    "id": 5,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 폐기물관리법령상 위해의료폐기물에 해당하지 않는 것은?\n[선택지] A) 조직물류폐기물 / B) 병리계폐기물 / C) 손상성폐기물 / D) 격리의료폐기물\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "격리의료폐기물",
+    "original_question": "폐기물관리법령상 위해의료폐기물에 해당하지 않는 것은?"
+  },
+  {
+    "id": 6,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n주업적 임업경영의 필요조건과 가장 관계가 적은 것은?\nA) 산림의 집단화\nB) 농림 복합 경영 형태의 추진\nC) 매년 균등량의 보속생산\nD) 산림 관리 조직의 정비",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "농림 복합 경영 형태의 추진",
+    "original_question": "주업적 임업경영의 필요조건과 가장 관계가 적은 것은?"
+  },
+  {
+    "id": 7,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n경비업법령상 경비원의 장비 및 출동차량 등에 관한 설명으로 옳은 것은?\nA) 경비원이 휴대할 수 있는 장비는 근무 외에도 휴대할 수 있다.\nB) 경비원은 지방경찰청장의 허가를 받아 장비를 임의로 개조하여 통상의 용법과 달리 사용할 수 있다.\nC) 경비원이 사용하는 방검복의 경우는 경찰공무원이 사용하는 방검복과 그 디자인이 구분될 필요가 없다.\nD) 지방경찰청장은 경비업자로부터 제출받은 출동차량 등의 사진을 검토한 후 경비업자에게 그 도색 및 표지 변경 등에 대한 시정명령을 할 수 있다.",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "경비원이 휴대할 수 있는 장비는 근무 외에도 휴대할 수 있다.",
+    "original_question": "경비업법령상 경비원의 장비 및 출동차량 등에 관한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 8,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 권리에 대한 설명으로 틀린 것은?\nA) 권리의 본질에 관해 오늘날의 통설은 권리법력설이다.\nB) 고대에 있어서의 법률관계는 의무의 측면에서 규율되었다.\nC) 현대 법학에서의 법률관계는 권리본위의 측면에서 규율한다.\nD) 이익설은 예링이 이익법학과 목적법학의 이론에 입각하여 주장한 학설이다.",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "현대 법학에서의 법률관계는 권리본위의 측면에서 규율한다.",
+    "original_question": "권리에 대한 설명으로 틀린 것은?"
+  },
+  {
+    "id": 9,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n질소분자 1.07 × 1023 개는 몇 몰(mol)에 해당하는가?\nA) 6.85 × 1024\nB) 1.67 × 1021\nC) 11.4\nD) 0.178",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "0.178",
+    "original_question": "질소분자 1.07 × 1023 개는 몇 몰(mol)에 해당하는가?"
+  },
+  {
+    "id": 10,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 측정에서 확률오차(혹은 비체계적 오차)와 체계오차를 신뢰도와 타당도의 개념과 연결시켜 생각할 때, 타당도 높으나 신뢰도가 낮은 경우는 어디에 해당하는가?\n[선택지] A) 확률오차가 작고 체계오차가 작을 경우 / B) 확률오차가 크고 체계오차가 작을 경우 / C) 확률오차가 작고 체계오차가 클 경우 / D) 확률오차가 크고 체계오차가 클 경우\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "확률오차가 작고 체계오차가 클 경우",
+    "original_question": "측정에서 확률오차(혹은 비체계적 오차)와 체계오차를 신뢰도와 타당도의 개념과 연결시켜 생각할 때, 타당도 높으나 신뢰도가 낮은 경우는 어디에 해당하는가?"
+  },
+  {
+    "id": 11,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 관세법 상 특허 보세구역에 대한 설명으로 옳지 않은 것은?\nA) 특허 보세구역을 설치 ․ 운영하려는 자는 세관장의 특허를 받아야 하며, 기존의 특허를 갱신하려는 경우에도 또한 같다.\nB) 특 허 보 세 구 역 의 특 허 기 간 은 10년 이 내 로 한 다.다 만, 보 세 전 시 장 의 특허기간은 해당 박람회 등의 기간을 고려하여 세관장이 정하는 기간으로 하되 세관장은 전시 목적을 달성하기 위하여 부득이하다고 인정할 만한 사유가 있을 때에는 그 기간을 연장할 수 있다.\nC) 보세공장에서는 세관장의 허가를 받지 아니하고는 내 국물품만을 원료로 하거나 재료로 하여 제조․ 가공하거나 그 밖에 이와 비슷한 작업을 할 수 없다.\nD) 보세창고에는 외국 물품이나 통관을 하려는 물품을 장치하고 , 운영인은 미리 세관장의 허가를 받아 외 국 물품이나 통관을 하려는 물품의 장치에 방해되지 아니하는 범위에서 보세창고에 내 국물품을 장치할 수 있다.\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "D",
+    "gold_text": "보세창고에는 외국 물품이나 통관을 하려는 물품을 장치하고 , 운영인은 미리 세관장의 허가를 받아 외 국 물품이나 통관을 하려는 물품의 장치에 방해되지 아니하는 범위에서 보세창고에 내 국물품을 장치할 수 있다.",
+    "original_question": "관세법 상 특허 보세구역에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 12,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 작업급의 영급 관계가 편중되어 노령림이 너무 많거나 유령림이 너무 많은 때 윤벌기로 구한 연벌량에서 오는 불이익을 적게 하여 수확량을 대략 균등하게 지속시키기 위해서 채택하는 생산기간은?\nA) 회귀년(回歸年)\nB) 갱신기(更新期)\nC) 개량기(改良期)\nD) 윤벌령(輪伐齡)",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "개량기(改良期)",
+    "original_question": "작업급의 영급 관계가 편중되어 노령림이 너무 많거나 유령림이 너무 많은 때 윤벌기로 구한 연벌량에서 오는 불이익을 적게 하여 수확량을 대략 균등하게 지속시키기 위해서 채택하는 생산기간은?"
+  },
+  {
+    "id": 13,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 인지·정서·행동치료(REBT)의 상담기법 중정서 기법에 해당하지 않는 것은?\nA) 역할연기\nB) 수치공격 연습\nC) 자기관리\nD) 무조건적 수용",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "자기관리",
+    "original_question": "인지·정서·행동치료(REBT)의 상담기법 중정서 기법에 해당하지 않는 것은?"
+  },
+  {
+    "id": 14,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 전세계적으로 가장 문제되는 잡초는?\nA) 피, 올방개\nB) 향부자, 부레옥잠\nC) 가래, 바랭이\nD) 올챙이고랭이, 방동사니",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "향부자, 부레옥잠",
+    "original_question": "전세계적으로 가장 문제되는 잡초는?"
+  },
+  {
+    "id": 15,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 청소년 성격평가 질문지(PAI-A)에 관한 설명으로 옳지 않은 것은?\nA) 심리검사 척도개발에서 합리적, 경험적 접근을 강조하는 구성타당화에 근거를 두고 개발되었다.\nB) 반응방식을 '예/아니오'로 제한한 검사로, 인간의 다양한 성격을 기술하는 문항을 수집하여 문항표집을 만들었다.\nC) 검사의 하위요인은 타당도 척도, 임상척도, 치료고려 척도, 대인관계 척도로 구분하였다.\nD) 행동손상 정도 및 주관적 불편감 수준을 정확히 파악할 수 있는 4점 평정 척도로 구성되었다.",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "반응방식을 '예/아니오'로 제한한 검사로, 인간의 다양한 성격을 기술하는 문항을 수집하여 문항표집을 만들었다.",
+    "original_question": "청소년 성격평가 질문지(PAI-A)에 관한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 16,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n경영분석과 기업진단의 차이점에 관한 설명으로 옳은 것은?\nA) 경영분석은 양적분석 방법으로만 이루어져 있고 기업진단은 질적분석 방법으로만 이루어져 있다.\nB) 경영분석에 비하여 기업진단은 상대적으로 문제점의 발견과 해결책 제시를 더 강조한다.\nC) 경영분석은 기업진단에 비해서 경영분석범위가 더 광범위하다.\nD) 기업진단에 비하여 경영분석이 더 많은 자료를 활용하며 문제의 발견과 해결책을 제시하는 컨설팅의 성격을 가지고 있다.",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "경영분석에 비하여 기업진단은 상대적으로 문제점의 발견과 해결책 제시를 더 강조한다.",
+    "original_question": "경영분석과 기업진단의 차이점에 관한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 17,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n지방교육재정교부금제도에 대한 설명으로 옳지 않은 것은?\nA) 기준 재정수입액은 교육․학예에 관한 지방자치단체 교육비 특별 회계의 수입 예상액으로 한다.\nB) 기준 재정수입액을 산정하기 위한 각 측정 단위의 단위당금액을 단위 비용이라 한다.\nC) 교육부 장관은 기준 재 정수입액이 기준 재정수요액에 미치지 못하는 지방자치단체에 대해서는 그 부족한 금액을 기준으로 하여 보통교부금을 총액으로 교부한 다 .\nD) 특별교부금은 지방교육행정 및 지방교육재정의 운용실적이 우수한 지방자치단체에 재정지원이 필요할 때 교부한 다 .",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "기준 재정수입액을 산정하기 위한 각 측정 단위의 단위당금액을 단위 비용이라 한다.",
+    "original_question": "지방교육재정교부금제도에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 18,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 학교폭력 예방 및 대책에 관한 법률 의 내용으로 옳지 않은 것은?\n[선택지] A) 학교폭력 현장을 보거나 그 사실을 알게 된 자는 학교 등 관계기관에 이를 즉시 신고하여야 한다. / B) 국가는 학교폭력 예방 및 근절을 위하여 학교폭력 업무 등을 전담하는 경찰관을 둘 수 있다. / C) 학교폭력대책자치위원회는 가해 학생이 특별교육을 이수할 경우 해당 학생의 보호자도 함께 교육을 받게 하여야 한다. / D) 학교폭력대책자치위원회는 가해 학생에 대한 퇴학 처분을 학교 운영위원장에게 요청하여야 한다.\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "학교폭력대책자치위원회는 가해 학생에 대한 퇴학 처분을 학교 운영위원장에게 요청하여야 한다.",
+    "original_question": "학교폭력 예방 및 대책에 관한 법률 의 내용으로 옳지 않은 것은?"
+  },
+  {
+    "id": 19,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n잡초종자의 수명을 좌우하는 요인 중 저장조건에 해당되지 않는 것은?\nA) 휴면성\nB) 수분조건\nC) 산소조건\nD) 매몰된 깊이",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "휴면성",
+    "original_question": "잡초종자의 수명을 좌우하는 요인 중 저장조건에 해당되지 않는 것은?"
+  },
+  {
+    "id": 20,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 아이즈너(Eisner)의 교육과정 이론에 대한 설명으로 옳지 않은 것은?\nA) 교육적 감식 안에 토대한 표준화 검사가 필요하다.\nB) 평가는 교육과정 개발의 모든 과정에서 이루어져야 한다.\nC) 교육 내용을 선정할 때 학교에서 가르치지 않는 것에 대하여 고려해야 한다.\nD) 행동적 목표에 대한 보완으로 표현적 결과(expressive outcomes)를 고려해야 한다.\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "A",
+    "gold_text": "교육적 감식 안에 토대한 표준화 검사가 필요하다.",
+    "original_question": "아이즈너(Eisner)의 교육과정 이론에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 21,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] ADDIE 모형에 대한 설명으로 옳지 않은 것은?\n[선택지] A) 분석 － 요구 분석, 학습자 분석, 환경 분석, 과 제 분석 등이 실시 된다. / B) 설계－수행 목표 명세화 , 교수전략 및 매체 선정 등이 실시된 다 . / C) 개발－설계 명세서를 토대로 교수학습 자료를 개발한 다 . / D) 평가－ 평가도구를 제작하고 평가를 실시한 다 .\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "평가－ 평가도구를 제작하고 평가를 실시한 다 .",
+    "original_question": "ADDIE 모형에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 22,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n콜센터 운영에 있어서 CTI솔루션을 적용할 경우에 대한설명으로 옳지 않은 것은?\nA) 응대요원이 비생산적인 작업에 소비되는 시간을 크게 줄일 수 있다.\nB) 콜의 흐름과 응대요원의 작업현황을 관리자가 모니터링 할 수 있다.\nC) 각종 통계분석을 통해 운영상의 문제점을 적시에 찾아내서 콜센터의 운영을 객관적으로 해결해 나갈 수있다.\nD) 상담요원이 주관적으로 고객의 정보를 고객과의 응대과정을 통해 파악한다.",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "상담요원이 주관적으로 고객의 정보를 고객과의 응대과정을 통해 파악한다.",
+    "original_question": "콜센터 운영에 있어서 CTI솔루션을 적용할 경우에 대한설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 23,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n소득세법상 원천징수하는 법인의 소득세 납세지는 원칙적으로 어느 곳인가?\nA) 주소지\nB) 거소지\nC) 본점 소재지\nD) 국내 원천소득 발생장소",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "C",
+    "gold_text": "본점 소재지",
+    "original_question": "소득세법상 원천징수하는 법인의 소득세 납세지는 원칙적으로 어느 곳인가?"
+  },
+  {
+    "id": 24,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 자기테이프에 대한 설명으로 옳은 것은?\n선택지:\nA) Direct Access가 가능하다.\nB) 출력 장치로만 사용된다.\nC) 각 블록 사이에는 간격(Gap)이 없다.\nD) 블록 단위로 데이터를 전송한다.",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "블록 단위로 데이터를 전송한다.",
+    "original_question": "자기테이프에 대한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 25,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 대리에 관한 설명으로 옳지 않은 것은?\n선택지:\nA) 대리인이 그 권한내에서 본인을 위한 것임을 표시한 의사표시는 직접 본인에게 효력이 생긴다.\nB) 복대리인은 본인에 대하여 대리인과 동일한 권리의무가 있다.\nC) 대리인이 수인(數人)인 때에는 법률 또는 수권행위에서 다른 정함이 없으면 공동으로 본인을 대리한다.\nD) 임의대리권은 대리인의 성년후견의 개시로 소멸된다.",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "C",
+    "gold_text": "대리인이 수인(數人)인 때에는 법률 또는 수권행위에서 다른 정함이 없으면 공동으로 본인을 대리한다.",
+    "original_question": "대리에 관한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 26,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 감염병의 간접전파 매개체로 옳지 않은 것은?\nA) 개달물\nB) 식품\nC) 비말\nD) 공기",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "비말",
+    "original_question": "감염병의 간접전파 매개체로 옳지 않은 것은?"
+  },
+  {
+    "id": 27,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 관세법령상 과세전적부심사에 대한 설명으로 옳지 않은 것은?\n[선택지] A) 세관장이나 관세청장은 과세전적부 심사청구 기간이 지난 후 그 청구가 제기된 경우에는 관세심사위원회의 심사를 거치지 아니하고 결정할 수 있다. / B) 동일 납세의무자가 동일한 사안에 대하여 둘 이상의 세관장에게 과세전적부심사를 청구하여야 하는 경우에는 관세청장에게 심사를 청구할 수 있다. / C) 청구가 이유 있다고 인정되는 경우 청구의 전부를 채택하는 결정을 하여야 하고 일부를 채택하는 결정이나 재조사 결정은 할 수 없다. / D) 청구기간이 지났거나 보정기간 내에 보정하지 아니하는 경우 또는 적법하지 아니한 청구를 하는 경우 그 청구에 대하여는 심사하지 아니한다는 결정을 한다.\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "청구가 이유 있다고 인정되는 경우 청구의 전부를 채택하는 결정을 하여야 하고 일부를 채택하는 결정이나 재조사 결정은 할 수 없다.",
+    "original_question": "관세법령상 과세전적부심사에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 28,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n생태계의 생물군집은 주위의 무기적인 환경과 끊임없이 물질의 순환이 일어나고 있다. 대표적인 물질순환이 아닌 것은?\nA) 물순환\nB) 공기순환\nC) 탄소순환\nD) 질소순환",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "공기순환",
+    "original_question": "생태계의 생물군집은 주위의 무기적인 환경과 끊임없이 물질의 순환이 일어나고 있다. 대표적인 물질순환이 아닌 것은?"
+  },
+  {
+    "id": 29,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n지방교육자치에 관한 법률상 교육감에 대한 설명으로 옳지 않은 것은?\nA) 시․도의 교육․학예에 관한 사무의 집행기관이 다 .\nB) 교육․학예에 관한 교육규칙의 제정에 관한 사항을 관장한 다 .\nC) 교육감 후보자가 되려면 교육 경력과 교육행정경력을 각각 최소 1년 이상 갖추어야 한다.\nD) 주민은 교육감을 소환할 권리를 가진 다 .",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "교육감 후보자가 되려면 교육 경력과 교육행정경력을 각각 최소 1년 이상 갖추어야 한다.",
+    "original_question": "지방교육자치에 관한 법률상 교육감에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 30,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n직업별로 소비자행동에 어떤 차이가 있는지를 보기 위해 취업주부를 대상으로 전문직, 사무직, 생산직으로 나누어 소비성향을 측정하였다. 이 때 소비행동은 여러 개의 문항을 이용하여 연속변수의 척도를 구성하였다. 직업별로 소비행동의 차이가 있는지를 알아보려면 어떤 통계적 분석을 실시하는 것이 가장 적합한가?\nA) 분할표 분석\nB) 회귀분석\nC) 상관관계분석\nD) 분산분석",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "분산분석",
+    "original_question": "직업별로 소비자행동에 어떤 차이가 있는지를 보기 위해 취업주부를 대상으로 전문직, 사무직, 생산직으로 나누어 소비성향을 측정하였다. 이 때 소비행동은 여러 개의 문항을 이용하여 연속변수의 척도를 구성하였다. 직업별로 소비행동의 차이가 있는지를 알아보려면 어떤 통계적 분석을 실시하는 것이 가장 적합한가?"
+  },
+  {
+    "id": 31,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n블록의크기가 1KB(kilo byte)이고 각 블럭마다 총 256개의 블럭 주소를 담을 수 있다고 할 때, 파일의 크기가 1MB(mega byte)라면 몇 단계의 간접 인덱싱이 필요한가? (단, UNIX에서 i-node를 사용하여 간접 인덱싱을 한다고 가정한다.)\nA) 1단계\nB) 2단계\nC) 3단계\nD) 4단계",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "2단계",
+    "original_question": "블록의크기가 1KB(kilo byte)이고 각 블럭마다 총 256개의 블럭 주소를 담을 수 있다고 할 때, 파일의 크기가 1MB(mega byte)라면 몇 단계의 간접 인덱싱이 필요한가? (단, UNIX에서 i-node를 사용하여 간접 인덱싱을 한다고 가정한다.)"
+  },
+  {
+    "id": 32,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 경비업법상 일반경비원이 수행하는 사무가 아닌 것은?\n[선택지] A) 시설경비업무 / B) 신변보호업무 / C) 특수경비업무 / D) 기계경비업무\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "신변보호업무",
+    "original_question": "경비업법상 일반경비원이 수행하는 사무가 아닌 것은?"
+  },
+  {
+    "id": 33,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 청원경찰법령상 청원경찰로 임용이 된 경우에 이수하여야 할 교육과목과 수업시간으로 옳지 않은 것은? (단, 교육면제자는 고려하지 않는다.)\n선택지:\nA) 형사법 - 5시간\nB) 청원경찰법 - 5시간\nC) 경찰관직무집행법 - 5시간\nD) 시설경비 - 6시간",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "청원경찰법 - 5시간",
+    "original_question": "청원경찰법령상 청원경찰로 임용이 된 경우에 이수하여야 할 교육과목과 수업시간으로 옳지 않은 것은? (단, 교육면제자는 고려하지 않는다.)"
+  },
+  {
+    "id": 34,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 신뢰도(reliability)와 관련된 진술 중 올바른 것은?\nA) 체계적 오차(systematic error)가 작을수록 신뢰도가 높다.\nB) 표본의 수가 클수록 신뢰도는 높아진다.\nC) 측정값의 분산에 대한 진실값(참값)의 분산의 비율이다.\nD) 신뢰도계수는 특수한 경우에 음(negative)의 값을 가질 수 있다.",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "측정값의 분산에 대한 진실값(참값)의 분산의 비율이다.",
+    "original_question": "신뢰도(reliability)와 관련된 진술 중 올바른 것은?"
+  },
+  {
+    "id": 35,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n농약사용 후 토양변화에 대한 설명으로 가장 거리가 먼 것은?\nA) 농약의 성상이 산성으로 토양이 산성화 된다.\nB) 농약의 유효성분은 탄소와 수소를 주축으로 질소나 유황 등이 결합되어 있는 유기화합물이다.\nC) 토양미생물은 농약을 분해하여 영양원으로 이용하기도 한다.\nD) 토양 중 미생물에 영향을 주어 토양의 특성이 변화되지는 않는다.",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "A",
+    "gold_text": "농약의 성상이 산성으로 토양이 산성화 된다.",
+    "original_question": "농약사용 후 토양변화에 대한 설명으로 가장 거리가 먼 것은?"
+  },
+  {
+    "id": 36,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 2012년에 새로 신설되는 국가기술자격종목이 아닌 것은?\nA) 대기환경기사\nB) 기상감정기사\nC) 광학기기산업기사\nD) 컨테이너크레인운전기능사\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "A",
+    "gold_text": "대기환경기사",
+    "original_question": "2012년에 새로 신설되는 국가기술자격종목이 아닌 것은?"
+  },
+  {
+    "id": 37,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n임진왜란의 주요 사건을 시기 순으로 바르게 나열한 것은? (가) 김시민이 진주성에서 일본군을 저지하였다.(나) 조선수군이 명량해전에서 크게 승리하였다.(다)이순신이 옥포해전에서 승리하였다.(라) 조명연합 수군이 노량해전에서 승리하였다.(마)조명연합군이 평양성을 탈환하였다.\nA) (가)→(다)→(마)→(라)→(나)\nB) (가)→(마)→(다)→(나)→(라)\nC) (다)→(가)→(나)→(마)→(라)\nD) (다)→(가)→(마)→(나)→(라)",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "(다)→(가)→(마)→(나)→(라)",
+    "original_question": "임진왜란의 주요 사건을 시기 순으로 바르게 나열한 것은? (가) 김시민이 진주성에서 일본군을 저지하였다.(나) 조선수군이 명량해전에서 크게 승리하였다.(다)이순신이 옥포해전에서 승리하였다.(라) 조명연합 수군이 노량해전에서 승리하였다.(마)조명연합군이 평양성을 탈환하였다."
+  },
+  {
+    "id": 38,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\nGinzberg의 진로발달 단계 중 현실기에 관한 설명으로 옳은 것은?\nA) 놀이중심의 단계이다.\nB) 일이 요구하는 조건에 대하여 점차로 인식하는 단계이다.\nC) 능력과 흥미의 통합단계이다.\nD) 현실에 적응하고 직업적 안정을 이루는 단계이다.",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "능력과 흥미의 통합단계이다.",
+    "original_question": "Ginzberg의 진로발달 단계 중 현실기에 관한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 39,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: ICMPv6에서 IPv4의 ARP 역할 및 특정 호스트로의 전달 가능 여부 검사 기능을 하는 메시지는?\nA) 재지정 메시지\nB) 에코 요청 메시지\nC) 이웃 요청과 광고 메시지\nD) 목적지 도달 불가 메시지",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "이웃 요청과 광고 메시지",
+    "original_question": "ICMPv6에서 IPv4의 ARP 역할 및 특정 호스트로의 전달 가능 여부 검사 기능을 하는 메시지는?"
+  },
+  {
+    "id": 40,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 고객이 제품을 주문해서 받을 때 까지 걸리는 총 시간을 의미하는 것은?\nA) 주문주기시간(Order Cycle Time)\nB) 주문전달시간(Order Transmittal Time)\nC) 주문처리시간(Order Processing Time)\nD) 인도시간(Delivery Time)\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "B",
+    "gold_text": "주문전달시간(Order Transmittal Time)",
+    "original_question": "고객이 제품을 주문해서 받을 때 까지 걸리는 총 시간을 의미하는 것은?"
+  },
+  {
+    "id": 41,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 에너지 관련 대표적 국제카르텔 인 석유 수출국기구(OPEC)에 대한 설명으로 옳지 않은 것은?\n선택지:\nA) OPEC이 결성되기 전까지는 미국과 유럽의 거대 석유회사들이 국제 석유시장을 지배했다.\nB) OPEC은 아랍－이스라엘 전쟁(1973년)에서 이스라엘을 지지한 미국 등 서방국들에 대해 석유 수출을 중단했다.\nC) OPEC의 영향력은 대체재가 존재하지 않는 원유의 특성으로 가격이 탄력적이지 못하다는 점에 기인했다.\nD) 2000년대 이후 사우디아라비아는 OPEC 내에서 자신들의 영향력이 줄어들게 되자 OPEC 내의 주도권을 놓고 러시아와 경쟁해왔다.",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "2000년대 이후 사우디아라비아는 OPEC 내에서 자신들의 영향력이 줄어들게 되자 OPEC 내의 주도권을 놓고 러시아와 경쟁해왔다.",
+    "original_question": "에너지 관련 대표적 국제카르텔 인 석유 수출국기구(OPEC)에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 42,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 맥류포장에서 발생하는 잡초가 아닌 초종은?\nA) 둑새풀\nB) 쇠비름\nC) 냉이\nD) 갈퀴덩굴",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "쇠비름",
+    "original_question": "맥류포장에서 발생하는 잡초가 아닌 초종은?"
+  },
+  {
+    "id": 43,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 전기분석법이 다른 분석법에 비하여 갖고 있는 특징에 대하여 설명한 것 중 옳지 않은 것은?\nA) 기기장치가 비교적 저렴하다.\nB) 복잡한 시료에 대한 선택성이 있다.\nC) 화학종의 농도보다 활동도에 대한 정보를 제공한다.\nD) 전기화학측정법은 한 원소의 특정 산화상태에 따라 측정된다.\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "B",
+    "gold_text": "복잡한 시료에 대한 선택성이 있다.",
+    "original_question": "전기분석법이 다른 분석법에 비하여 갖고 있는 특징에 대하여 설명한 것 중 옳지 않은 것은?"
+  },
+  {
+    "id": 44,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 자기 코어(core) 기억장치에서 1word가 16bit로 되어 있다면 몇 장의 코어 플레인(core plane)이 필요한가?\n[선택지] A) 1장 / B) 4장 / C) 8장 / D) 16장\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "16장",
+    "original_question": "자기 코어(core) 기억장치에서 1word가 16bit로 되어 있다면 몇 장의 코어 플레인(core plane)이 필요한가?"
+  },
+  {
+    "id": 45,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 상법상 보험약관의 교부ㆍ설명의무에 관한 내용으로 옳은 것은? (다툼이 있으면 판례에 따름)\nA) 보험약관이 계약당사자에 대하여 구속력을 갖는 것은 계약당사자 사이에서 계약내용에 포함시키기로 합의하였기 때문이다.\nB) 보험계약이 성립한 후 3월 이내에 보험계약자는 보험자의 보험약관 교부ㆍ설명의무 위반을 이유로 그 계약을 철회할 수 있다.\nC) 보험자의 보험약관 교부ㆍ설명의무 위반시 보험계약자는 해당 계약을 소급해서 무효로 할 수 있는데, 그 권리의 행사시점은 보험사고 발생시부터이다.\nD) 보험자는 보험계약을 체결한 후에 보험계약자에게 중요한 사항을 설명하여야 한다.",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "보험약관이 계약당사자에 대하여 구속력을 갖는 것은 계약당사자 사이에서 계약내용에 포함시키기로 합의하였기 때문이다.",
+    "original_question": "상법상 보험약관의 교부ㆍ설명의무에 관한 내용으로 옳은 것은? (다툼이 있으면 판례에 따름)"
+  },
+  {
+    "id": 46,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 다음 글은 (가)의 부탁을 받고 (나)가 지은 것이 다 . (가)와 (나)에 대한 설명으로 옳은 것은? 우리는 ‘외교’, ‘준비’ 등의 미련한 꿈을 버리고 민중 직접 혁명의 수단을 취함을 선언하노라 . 조선 민족의 생존을 유지하자면 강도 일본을 쫓아내야 하고, 강도 일본을 쫓아내려면 오직 혁명으로써만 가능하니 , 혁명이 아니고는 강도 일본을 쫓아낼 방 법이 없는 바이다.\nA) (가)는 조선 의용대를 결성하였고 , (나)는 ‘국혼’을 강조하였다 .\nB) (가)는 신흥 무관 학교를 세웠고 , (나)는 형평사를 창립하였다 .\nC) (가)는 조선 건국 동맹을 조직하였고 , (나)는 식민 사학의 한국사 정체성론을 반박하였다 .\nD) (가)는 황포 군관 학교에서 훈련 받았고 , (나)는 민족주의",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "(가)는 황포 군관 학교에서 훈련 받았고 , (나)는 민족주의",
+    "original_question": "다음 글은 (가)의 부탁을 받고 (나)가 지은 것이 다 . (가)와 (나)에 대한 설명으로 옳은 것은? 우리는 ‘외교’, ‘준비’ 등의 미련한 꿈을 버리고 민중 직접 혁명의 수단을 취함을 선언하노라 . 조선 민족의 생존을 유지하자면 강도 일본을 쫓아내야 하고, 강도 일본을 쫓아내려면 오직 혁명으로써만 가능하니 , 혁명이 아니고는 강도 일본을 쫓아낼 방 법이 없는 바이다."
+  },
+  {
+    "id": 47,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 데이터베이스 마케팅의 전제조건에 대한 설명으로 틀린 것은?\nA) 모든 고객이 똑같지 않으며, 따라서 서로 다르게 대우를 받아야 한다.\nB) 상품중심의 마케팅에서 벗어나 고객중심의 마케팅체제로 변환해야 한다.\nC) 개별 고객이 필요로 하는 상품과 서비스를 파악하여 이를 효과적으로 제공하도록 노력해야 한다.\nD) 같은 고객 리스트를 대상으로 단시일 내에 반복해서 접촉하면 반응률이 증가한다.",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "같은 고객 리스트를 대상으로 단시일 내에 반복해서 접촉하면 반응률이 증가한다.",
+    "original_question": "데이터베이스 마케팅의 전제조건에 대한 설명으로 틀린 것은?"
+  },
+  {
+    "id": 48,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 손익계산서와 관련된 설명으로 옳지 않은 것은?\n선택지:\nA) 매출액은 총매출액에서 매출할인, 매출환입, 매출에누리를 차감한 금액으로 한다.\nB) 판매비와관리비는 제품 ㆍ 상품 ㆍ 용역 등의 판매활동과 기업의 관리활동에서 발생하는 비용으로서 매출원가에 속하지 않는 모든 영업비용을 포함한다.\nC) 영업외수익은 기업의 주된 영업활동이 아닌 활동으로부터 발생한 수익과 차익이다.\nD) 매출총이익은 매출액에서 매출원가, 판매비와관리비를 차감한 금액으로 한다.",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "매출총이익은 매출액에서 매출원가, 판매비와관리비를 차감한 금액으로 한다.",
+    "original_question": "손익계산서와 관련된 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 49,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 산복수로에서 쌓기공작물의 높이가 3m이고, 수로깊이가 1m일 때 수로받이의 근사적 길이는?\nA) 2.0~4.0m\nB) 4.0~6.0m\nC) 6.0~8.0m\nD) 8.0~10.0m\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "C",
+    "gold_text": "6.0~8.0m",
+    "original_question": "산복수로에서 쌓기공작물의 높이가 3m이고, 수로깊이가 1m일 때 수로받이의 근사적 길이는?"
+  },
+  {
+    "id": 50,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: RFM 분석에 관한 설명으로 틀린 것은?\nA) RFM 분석은 다이렉트 메일이나 카탈로그 우송리스트 추출에 빈번히 사용되고 있다.\nB) RFM 분석은 원리가 매우 간단하지만 실제로 높은 반응률을 가져오기 때문에 광범위하게 사용되고 있다.\nC) RFM 분석을 하기 위해서는 고객과의 거래기록이 전제가 되기 때문에 RFM 분석은 기존고객의 가치를 평가하는 방법이라고 할 수 있다.\nD) RFM 분석은 거래관계가 없는 잠재고객에 대해서도 직접 적용이 가능하다.\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "D",
+    "gold_text": "RFM 분석은 거래관계가 없는 잠재고객에 대해서도 직접 적용이 가능하다.",
+    "original_question": "RFM 분석에 관한 설명으로 틀린 것은?"
+  },
+  {
+    "id": 51,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n국민건강증진법령상 ‘과다한 음주는 건강에 해롭다 ’는 경고문구를 판매용 용기에 표기해야 하는 주류의 알코올 분 기준은 ?\nA) 1도 이상\nB) 5도 이상\nC) 10도 이상\nD) 17도 이상",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "1도 이상",
+    "original_question": "국민건강증진법령상 ‘과다한 음주는 건강에 해롭다 ’는 경고문구를 판매용 용기에 표기해야 하는 주류의 알코올 분 기준은 ?"
+  },
+  {
+    "id": 52,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 오리나무 잎벌레의 천적은?\n[선택지] A) 풀잠자리 / B) 침파리 / C) 무당벌레 / D) 실잠자리\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "무당벌레",
+    "original_question": "오리나무 잎벌레의 천적은?"
+  },
+  {
+    "id": 53,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n분말소화약제인 탄산수소나트륨 10kg이 1기압, 270℃에서 방사되었을 때 발생하는 이산화탄소의 양(m3)은? (단, Na의 원자량은 23g/mol 이다.)\nA) 2.65\nB) 26.5\nC) 5.30\nD) 53.0",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "2.65",
+    "original_question": "분말소화약제인 탄산수소나트륨 10kg이 1기압, 270℃에서 방사되었을 때 발생하는 이산화탄소의 양(m3)은? (단, Na의 원자량은 23g/mol 이다.)"
+  },
+  {
+    "id": 54,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] (가) 시기에 있었던 사실로 옳은 것은? 고종은 연호를 ‘광무’로 바꾸고 환구단을 세워 이곳에서 황제로 즉위하였으며 나라 이름을 (가)으로/로 선포하고 자주 독립 국가임을 알렸다 .\n[선택지] A) 별 기군을 창설하였다 . / B) 교육입국조서를 발표하였다 . / C) 통리기무아문을 설치하였다 . / D) 지계 발급 사업을 추진하였다 .\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "지계 발급 사업을 추진하였다 .",
+    "original_question": "(가) 시기에 있었던 사실로 옳은 것은? 고종은 연호를 ‘광무’로 바꾸고 환구단을 세워 이곳에서 황제로 즉위하였으며 나라 이름을 (가)으로/로 선포하고 자주 독립 국가임을 알렸다 ."
+  },
+  {
+    "id": 55,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 우체국금융에 대한 설명으로 옳은 것은?\n[선택지] A) 1905년부터 우편저금, 우편환과 우편보험을 실시하였다. / B) 1982년 12월 제정된 ｢우체국예금·보험에 관한 법률｣에 의거하여 1983년 1월부터 금융사업이 재개되었다. / C) 우체국의 금융업무에는 우체국예금, 우체국보험, 주택청약저축, 신탁, 펀드판매 등이 있다. / D) 우체국예금의 타인자본에는 예금을 통한 예수부채와 채권의 발행 등을 통한 차입부채가 있다.\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "1982년 12월 제정된 ｢우체국예금·보험에 관한 법률｣에 의거하여 1983년 1월부터 금융사업이 재개되었다.",
+    "original_question": "우체국금융에 대한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 56,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 액간접촉전위(liquid junction potential)에 대한 설명 중 틀린 것은?\nA) 양이온과 음이온의 확산속도가 다르기 때문에 발생한다.\nB) 조성이 다른 전해질 용액에 접촉할 때, 경계면에서 발생한다.\nC) 전극에 전기 이중층(electric double layer)이 생기는 이유이다.\nD) 두 용액 사이에 진한 전해질 용액을 포함한 염다리(salt bridge)를 사용하여 줄일 수 있다.",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "전극에 전기 이중층(electric double layer)이 생기는 이유이다.",
+    "original_question": "액간접촉전위(liquid junction potential)에 대한 설명 중 틀린 것은?"
+  },
+  {
+    "id": 57,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 표본의 크기를 결정하는데 고려해야 되는 요인과 가장 거리가 먼 것은?\n선택지:\nA) 신뢰도\nB) 표본추출방법\nC) 모집단의 동질성\nD) 수집된 자료가 분석되는 범주의 수",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "표본추출방법",
+    "original_question": "표본의 크기를 결정하는데 고려해야 되는 요인과 가장 거리가 먼 것은?"
+  },
+  {
+    "id": 58,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 농약의 수간주사 주입에 대한 설명 중 틀리는 것은?\n선택지:\nA) 주로 침투이행성 약제를 주입한다.\nB) 천적에 대한 영향 및 환경오염이 적다.\nC) 주입구멍의 각도는 45° 가 좋다.\nD) 나무중심을 향하여 정확히 주입구멍을 뚫는다.",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "나무중심을 향하여 정확히 주입구멍을 뚫는다.",
+    "original_question": "농약의 수간주사 주입에 대한 설명 중 틀리는 것은?"
+  },
+  {
+    "id": 59,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 생장에 필요한 에너지를 호기성 호흡이나 발효에 의해 얻으며, 생합성과정에서 산소를 꼭 필요로 하지 않는 균은?\nA) 절대호기성균\nB) 미호기성균\nC) 통성호기성균\nD) 내산소혐기성균\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "C",
+    "gold_text": "통성호기성균",
+    "original_question": "생장에 필요한 에너지를 호기성 호흡이나 발효에 의해 얻으며, 생합성과정에서 산소를 꼭 필요로 하지 않는 균은?"
+  },
+  {
+    "id": 60,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 청원경찰법상 청원경찰 등에 관한 설명 으로 옳지 않은 것은?\nA) 청원경찰법은 청원경찰의 원활한 운영을 목적으로 제정되었다.\nB) 청원경찰은 국내 주재 외국기관에도 배치될 수 있다.\nC) 청원경찰은 청원주 등 이 경비(經費)를 부담할 것을 조건으로 사업장 등의 경비(警備)를 담당하게 하기 위하여 배치하는 경찰을 말한다.\nD) 청원경찰은 청원주와 관할지방경찰청장의 감독을 받아 그 경비구역만의 경비를 목적으로 필요한 범위에서 경찰공무원법에 따른 경찰관의 직무를 수행한다.",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "청원경찰은 청원주 등 이 경비(經費)를 부담할 것을 조건으로 사업장 등의 경비(警備)를 담당하게 하기 위하여 배치하는 경찰을 말한다.",
+    "original_question": "청원경찰법상 청원경찰 등에 관한 설명 으로 옳지 않은 것은?"
+  },
+  {
+    "id": 61,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n칼슨(Carlson)의 분류에 따를 때, 공립학교가 해당되는 유형은?\nA) 유형I\nB) 유형II\nC) 유형III\nD) 유형IV",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "유형IV",
+    "original_question": "칼슨(Carlson)의 분류에 따를 때, 공립학교가 해당되는 유형은?"
+  },
+  {
+    "id": 62,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 물리적 점포가 존재하는 경우와 존재하지 않는 경우의 상권에 대한 설명 중 올바르지 않은 것은?\n[선택지] A) 물리적 점포가 존재하는 경우 잠재상권, 확률상권, 현재상권 등으로 구분하여 분석하기도 한다. / B) 상권의 가장 단순한 형태인 일반상권은 지역 내존재하는 여러 점포 중 가장 큰 점포를 이용하여 상권을 표기하는 방법이다. / C) 물리적 점포가 없는 경우 상권은 인터넷, 우편 등의 접촉수단에 대한 접근 가능성에 더 많은 영향을 받는다. / D) 무점포 판매의 경우 제품을 홍보하고 주문하는 수단이 발전함에 따라 상권으로 평가할 수 있는 범위가 넓어지게 되었다.\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "상권의 가장 단순한 형태인 일반상권은 지역 내존재하는 여러 점포 중 가장 큰 점포를 이용하여 상권을 표기하는 방법이다.",
+    "original_question": "물리적 점포가 존재하는 경우와 존재하지 않는 경우의 상권에 대한 설명 중 올바르지 않은 것은?"
+  },
+  {
+    "id": 63,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 지방자치단체 간의 관계에 대한 설명으로 옳지 않은 것은?\nA) 기초자치단체와 광역자치단체의 관계는 대등한 것이 원칙이지만, 법령 규정으로 감독관계가 성립하기도 한다.\nB) 지방자치단체 간의 행정협의회의 회장과 위원은 규약으로 정하는 바에 따라 관계지방자치단체의 직원 중에서 선임한다.\nC) 시․도지사 전국협의체를 설립한 때에는 그 협의체의 대표자는 국무총리에게 신고하여야 한다.\nD) 지방자치단체 조합을 해산한 경우에 그 재산의 처분은 관계 지방자치단체의 협의에 따른다.",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "시․도지사 전국협의체를 설립한 때에는 그 협의체의 대표자는 국무총리에게 신고하여야 한다.",
+    "original_question": "지방자치단체 간의 관계에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 64,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n광고의 직접적인 반응 척도로 적합하지 않은 것은?\nA) 도달률(Reach)\nB) 도달빈도(Frequency)\nC) 강도(Impact)\nD) 선호도(Preference)",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "선호도(Preference)",
+    "original_question": "광고의 직접적인 반응 척도로 적합하지 않은 것은?"
+  },
+  {
+    "id": 65,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n경비업법령상 경비원 교육에 관한 설명으로 옳은 것은?\nA) 일반경비원의 신임교육에서 이론교육은 6시간이고 과목은 경비업법, 범죄예방론, 형사법이다.\nB) 특수경비업자는 채용 전 5년 이내에 특수경비업무에 종사하였던 경력이 있는 사람을 특수경비원으로 채용한 경우에는 신임교육을 면제할 수 있다.\nC) 경비업자는 소속 일반경비원에게 매월 4시간 이상의 직무교육을 받도록 하여야 한다.\nD) 특수경비업자는 소속 특수경비원에게 매월 8시간 이상의 직무교육을 받도록 하여야 한다.",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "A",
+    "gold_text": "일반경비원의 신임교육에서 이론교육은 6시간이고 과목은 경비업법, 범죄예방론, 형사법이다.",
+    "original_question": "경비업법령상 경비원 교육에 관한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 66,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 직업상담 프로그램 중 그 목표가 다른 것은?\nA) 협동적 사회행동 추구\nB) 퇴직준비 프로그램\nC) 충격완화 프로그램\nD) 의사결정능력 배양",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "충격완화 프로그램",
+    "original_question": "직업상담 프로그램 중 그 목표가 다른 것은?"
+  },
+  {
+    "id": 67,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 유기염소계의 침투성 살균제로서 예방 및 치료효과가 있으며 작물의 흰가루병 및 녹병에 적용할 수 있는 농약은?\nA) 플루실라졸 수화제\nB) 펜헥사이드 수화제\nC) 트리포린 유제\nD) 아이소프로티올레인 유제",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "트리포린 유제",
+    "original_question": "유기염소계의 침투성 살균제로서 예방 및 치료효과가 있으며 작물의 흰가루병 및 녹병에 적용할 수 있는 농약은?"
+  },
+  {
+    "id": 68,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 입지 이론에 대한 설명으로 옳지 않은 것은?\n[선택지] A) 베버(Weber)의 최소 비용 이론은 생산비용 최소화가 가능한 최적 입지를 설명하고 있다. / B) 뢰쉬(Lösch)의 최대 수요 이론은 최대 이윤(maxim ump rofit) 개념에 치중한 이론으로, 입지에 있어서 수요의 개념을 주요 변수로 본다. / C) 호텔링(Hotelling)의 상호 의존적 입지 이론은 선형적 시장에서 두 기업 간의 경쟁이라는 단순 구조를 가정한 입지 이론이다. / D) 튀넨(Thu ̈ nen)은 입지지대 곡선에 의해 토지이용 구조를 설명 하면서 제조업에 주목하는 입지 이론을 제시하였다.\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "튀넨(Thu ̈ nen)은 입지지대 곡선에 의해 토지이용 구조를 설명 하면서 제조업에 주목하는 입지 이론을 제시하였다.",
+    "original_question": "입지 이론에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 69,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 다음 전투 이후에 일어난 사건으로 옳은 것만을 모두 고르면 ? 이 근행이 군사 20만 명의 대군을 이 끌고 매소성 (買肖城 )에 머물렀다 . 우리 군사가 공격하여 달아나게 하고 전마 30, 380 필을 얻었는데 , 남겨놓은 병 장기도 그 정도 되었다 .－삼국사기－ㄱ. 웅진도 독부가 설치되었다 .ㄴ.김흠돌이 반란을 일으켰다 .ㄷ.교육 기관인 국학이 설립되었다 .ㄹ .복신과 도침이 부여풍과 함께 백제 부흥 운동을 일으켰다 .\nA) ㄱ, ㄴ\nB) ㄱ, ㄹ\nC) ㄴ, ㄷ\nD) ㄷ, ㄹ",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "ㄴ, ㄷ",
+    "original_question": "다음 전투 이후에 일어난 사건으로 옳은 것만을 모두 고르면 ? 이 근행이 군사 20만 명의 대군을 이 끌고 매소성 (買肖城 )에 머물렀다 . 우리 군사가 공격하여 달아나게 하고 전마 30, 380 필을 얻었는데 , 남겨놓은 병 장기도 그 정도 되었다 .－삼국사기－ㄱ. 웅진도 독부가 설치되었다 .ㄴ.김흠돌이 반란을 일으켰다 .ㄷ.교육 기관인 국학이 설립되었다 .ㄹ .복신과 도침이 부여풍과 함께 백제 부흥 운동을 일으켰다 ."
+  },
+  {
+    "id": 70,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n관세법 시행령 상무역원활화위원회에 대한 설명으로 옳은 것은?\nA) 무역원활화위원회는 위원장 1명을 포함하여 25명 이내의 위원으로 구성하며, 위원회의 위원장은 기획재정부 장관이 된다.\nB) 무역원활화위원회의 사무를 처리하기 위하여 간사 1명을 두며, 간사는 기획재정부의 고위 공무원단에 속하는 공무원 중에서 기획재정부 차관이 지명한다.\nC) 무역원활화위원회의 회의를 소집하려면 회의 개최 7일 전까지 회의 일시 ㆍ장소 및 안건을 각 위원에게 서면으로 알려야 하지만, 긴급한 사정이 있는 경우에는 회의 개최 전날까지 구두로 알릴 수 있다.\nD) 기획재정부 차관은 무역원활화위원회의 위원에게 심신장애가 발생한 경우에는 해당 위원을 해임 또는 해촉할 수 있다.",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "무역원활화위원회의 회의를 소집하려면 회의 개최 7일 전까지 회의 일시 ㆍ장소 및 안건을 각 위원에게 서면으로 알려야 하지만, 긴급한 사정이 있는 경우에는 회의 개최 전날까지 구두로 알릴 수 있다.",
+    "original_question": "관세법 시행령 상무역원활화위원회에 대한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 71,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 도시재생 활성화 및 지원에 관한 특별법상 도시재생에 대한 설명으로 옳지 않은 것은?\nA) 국가도시재생기본방침은 도시재생을 종합적 ㆍ 계획 적ㆍ 효율적으로 추진하기 위하여 수립하는 국가도시재생전략을 말한다.\nB) 도시재생 활성화 지역은 국가와 지방자치단체의 자원과 역량을 집중함으로써 도시재생을 위한 사업의 효과를 극대화하려는 전략적 대상지역으로, 그 지정 및 해제를 도시재생전략계획으로 결정하는 지역을 말한다.\nC) 도시경제 기반형 활성화 계획은 생활권 단위의 생활환경 개선, 기 초 생활 인프라 확충, 공동체 활성화, 골목경제 살리기 등을 위한 도시재생 활성화 계획을 말한다.\nD) 국토교통부 장관은 도시재생 활성화를 위한 국가도시재생기본 방침을 10년마다 수립하여야 하며, 필요한 경우 5년마다 그 내용을 재검토하여 정비할 수 있다.",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "도시경제 기반형 활성화 계획은 생활권 단위의 생활환경 개선, 기 초 생활 인프라 확충, 공동체 활성화, 골목경제 살리기 등을 위한 도시재생 활성화 계획을 말한다.",
+    "original_question": "도시재생 활성화 및 지원에 관한 특별법상 도시재생에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 72,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n손익계산서에 대한 설명으로 옳지 않은 것은? (1점)\nA) 손익계산서는 경영성과에 대한 유용한 정보를 제공한다.\nB) 매출액은 총매출액에서 매출할인, 매출환입, 매출에누리를 차감한 금액으로 한다.\nC) 매출원가는 매출액에 대응하는 원가로서, 매출원가의 산출과정을 재무상태표 본문에 표시하거나 주석으로 기재한다.\nD) 포괄손익은 일정 기간 동안 주주와의 자본거래를 제외한 모든 거래나 사건에서 인식한 자본의 변동을 말한다.",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "C",
+    "gold_text": "매출원가는 매출액에 대응하는 원가로서, 매출원가의 산출과정을 재무상태표 본문에 표시하거나 주석으로 기재한다.",
+    "original_question": "손익계산서에 대한 설명으로 옳지 않은 것은? (1점)"
+  },
+  {
+    "id": 73,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 반복이 없는 2 요인실험에서 요인A의 수준수는 3, T1∙＝2, T2∙＝12, T3∙＝8이고, 요인 B의 수준수는 4, T∙1＝12, T∙2＝3, T∙3＝3, T∙4＝4이었다. 이 때 제곱합 SA와 SB는 각각 약 얼마인가?\n선택지:\nA) SA＝9.33, SB＝16.83\nB) SA＝9.33, SB＝19.00\nC) SA＝12.67, SB＝16.83\nD) SA＝12.67, SB＝19.00",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "SA＝12.67, SB＝19.00",
+    "original_question": "반복이 없는 2 요인실험에서 요인A의 수준수는 3, T1∙＝2, T2∙＝12, T3∙＝8이고, 요인 B의 수준수는 4, T∙1＝12, T∙2＝3, T∙3＝3, T∙4＝4이었다. 이 때 제곱합 SA와 SB는 각각 약 얼마인가?"
+  },
+  {
+    "id": 74,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 관세법 상관세 환급금의 환급 등에 대한 설명으로 옳지 않은 것은?\nA) 세관장은 납세의무자가 관세 ․ 가산금 ․ 가산세의 과오납금을 청구할 때에는 대통령령으로 정하는 바에 따라 지체 없이 이를 관세 환급금으로 결정하고 30일 이내에 환급하여야 한다.\nB) 납세의무자의 관세환급금에 관한 권리는 대통령령으로 정하는 바에 따라 제3자에게 양도할 수 있다.\nC) 세관장은 관세 환급금의 환급액이 과다한 것을 알게 되었을 때에는 해당 관세 환급금을 지급받은 자로부터 과다 지급된 금액을 징수하여야 한다.\nD) 세관장은 관세 환급금의 과다환급액을 징수할 때에는 과다 환급을 한 날부터 징수 결정을 하는 날까지의 기간에 대하여 대통령령으로 정하는 이율에 따라 계산한 금액을 과다환급액에 더하여야 한다.\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "D",
+    "gold_text": "세관장은 관세 환급금의 과다환급액을 징수할 때에는 과다 환급을 한 날부터 징수 결정을 하는 날까지의 기간에 대하여 대통령령으로 정하는 이율에 따라 계산한 금액을 과다환급액에 더하여야 한다.",
+    "original_question": "관세법 상관세 환급금의 환급 등에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 75,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n병해충 방제를 위한 종자 소독법이 아닌 것은?\nA) 침지법\nB) 분의법\nC) 훈증법\nD) 분무법",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "분무법",
+    "original_question": "병해충 방제를 위한 종자 소독법이 아닌 것은?"
+  },
+  {
+    "id": 76,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\npH가 10.0인 Zn2+ 용액을 EDTA로 적정하였을 때 당량점에서 Zn2+의 농도가 1.0×10-14M 이었다. 용액의 pH가 11.0일 때 당량점에서의 Zn2+의 농도(M)는? (단, 암모니아 완충용액에서의 Zn2+의 분율은 1.8×10-5로 일정하며, Zn2+ -EDTA 형성상수는 3.16×1016 이고, pH 10.0 및 11.0 에서 EDTA 중 Y4-의 분율은 각각 0.36과 0.85 이다.)\nA) 2.36×10-14\nB) 3.60×10-15\nC) 4.23×10-15\nD) 6.51×10-15",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "6.51×10-15",
+    "original_question": "pH가 10.0인 Zn2+ 용액을 EDTA로 적정하였을 때 당량점에서 Zn2+의 농도가 1.0×10-14M 이었다. 용액의 pH가 11.0일 때 당량점에서의 Zn2+의 농도(M)는? (단, 암모니아 완충용액에서의 Zn2+의 분율은 1.8×10-5로 일정하며, Zn2+ -EDTA 형성상수는 3.16×1016 이고, pH 10.0 및 11.0 에서 EDTA 중 Y4-의 분율은 각각 0.36과 0.85 이다.)"
+  },
+  {
+    "id": 77,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 학교폭력 예방 및 대책에 관한 법률 상중학교에서 발생한 학교폭력 문제 처리 과정에서 중학생인 가해학생에 대해 취할 수 있는 조치가 아닌 것은?\nA) 출석정지\nB) 학급 교체\nC) 전학\nD) 퇴학 처분",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "퇴학 처분",
+    "original_question": "학교폭력 예방 및 대책에 관한 법률 상중학교에서 발생한 학교폭력 문제 처리 과정에서 중학생인 가해학생에 대해 취할 수 있는 조치가 아닌 것은?"
+  },
+  {
+    "id": 78,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 기획의 원칙에 대한 설명으로 옳은 것은?\n[선택지] A) 기획자의 전문성이 부각될 수 있는 전문용어를 사용한다. / B) 기획자의 주관이 개입되지 않도록 객관적 정보를 통해 미래를 예측한다. / C) 조직의 목적 달성을 위해 처음 의도한 기획안은 변경하지 않아야 한다. / D) 추상성이 낮은 수준에서 높은 수준으로 순차적으로 기획한다.\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "기획자의 주관이 개입되지 않도록 객관적 정보를 통해 미래를 예측한다.",
+    "original_question": "기획의 원칙에 대한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 79,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 문제 중심 학습(Problem-Bas edLearning)에 대한 설명으로 옳지 않은 것은?\n선택지:\nA) 모델링, 코칭, 비계 설정, 명확한 표현, 반성적 사고 등이 핵심적인 방법으로 활용된다.\nB) 자기주도적 학습이 이루어지면서 문제 해결 전략을 선택하고 적용하는 방법을 배우게 된다.\nC) 실제 생활과 관련된 문제가 제시된다는 점에서 실제성이 강조되어 활동의 의미가 더 커진다.\nD) 비구조적 문제를 특징으로 하며, 학습자가 문제를 찾아내고 분석하며 전략을 찾는다.",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "A",
+    "gold_text": "모델링, 코칭, 비계 설정, 명확한 표현, 반성적 사고 등이 핵심적인 방법으로 활용된다.",
+    "original_question": "문제 중심 학습(Problem-Bas edLearning)에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 80,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 인적자본이론에서 연령이 적은 근로자일수록 이동경향이 높게 나타나는 이유와 가장 거리가 먼 것은?\n선택지:\nA) 연령이 적을수록 위험선호형이기 때문이다.\nB) 연령이 적을수록 새로운 직장에서 받는 임금이 높을 가능성이 크기 때문이다.\nC) 연령이 적을수록 새로운 직장에서 임금을 회수할 기간이 길기 때문이다.\nD) 연력이 적을수록 이동비용이 적기 때문이다.",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "연령이 적을수록 새로운 직장에서 받는 임금이 높을 가능성이 크기 때문이다.",
+    "original_question": "인적자본이론에서 연령이 적은 근로자일수록 이동경향이 높게 나타나는 이유와 가장 거리가 먼 것은?"
+  },
+  {
+    "id": 81,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n브루너(J S Bru ner)의 ‘지식의 구조’에 대한 설명으로 옳지 않은 것은?\nA) 경험 중심 교육과정의 핵심적인 원리이다.\nB) 특정 학문에서의 학문 현상을 이해하기 위한 개념적 수단이다.\nC) 학문에 내재해 있는 기본적인 아이디어나 개념들을 구조화한 것이다.\nD) 배운 내용을 사태에 적용하기 쉽고 위계적인 지식 사이의 간격을 좁힐 수 있게 해준다.",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "A",
+    "gold_text": "경험 중심 교육과정의 핵심적인 원리이다.",
+    "original_question": "브루너(J S Bru ner)의 ‘지식의 구조’에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 82,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 패널조사에 대한 설명으로 옳지 않은 것은?\nA) 종단조사의 대표적인 조사법이다.\nB) 일정한 시간간격을 두고 반복적으로 측정하는 조사방법이다.\nC) 조사원이 조사대상을 방문하여 질문지를 주고 일정기간 유치, 후일에 질문지를 받아가는 방법을 말한다.\nD) 패널조사의 문제점은 패널구성원들이 측정이 이루어지는 기간동안에 패널에서 탈락되지 않아야만 조사결과 얻어진 측정치들간에 의미있는 비교를 할 수 있다는 점이다.",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "조사원이 조사대상을 방문하여 질문지를 주고 일정기간 유치, 후일에 질문지를 받아가는 방법을 말한다.",
+    "original_question": "패널조사에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 83,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 겔소와 헤이즈(C. Gelso & J. Hayes)가 주장하는 수련생의 역전이 관리 필수항목이 아닌것은?\n[선택지] A) 자기통찰 / B) 자기개방 / C) 공감 / D) 개념화 능력\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "자기개방",
+    "original_question": "겔소와 헤이즈(C. Gelso & J. Hayes)가 주장하는 수련생의 역전이 관리 필수항목이 아닌것은?"
+  },
+  {
+    "id": 84,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n딜레마이론에 대한 설명으로 옳은 것은?\nA) 부정확한 정보와 의사결정자의 결정 능력 한계로 인해 발생 하는 딜레마 상황에 주목한 다 .\nB) 대안을 선택하지 않는 비 결정도 딜레마에 대한 하나의 대응 형태로 볼 수 있다.\nC) 두 대안이 추구하는 가치 간 충돌이 있는 경우 결국 절충안을 선택하게 된다.\nD) 딜레마의 구성 요건으로서 단절성 (dis creteness) 이란 시간의 제약이 존재하므로 어떤 식의 결정이든 해야 함을 의미한 다 .",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "대안을 선택하지 않는 비 결정도 딜레마에 대한 하나의 대응 형태로 볼 수 있다.",
+    "original_question": "딜레마이론에 대한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 85,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 피어슨 상관계수에 관한 설명으로 옳음 것은?\n[선택지] A) 두 변수가 곡선관계가 되었을 때 기울기를 의미한다. / B) 두 변수가 모두 양적변수일 때만 사용한다. / C) 상관계수가 음일 경우는 어느 한 변수가 커지면 다른 변수도 커지려는 경향이 있다. / D) 단순회귀분석에서 결정계수의 제곱근이 반응변수와 설명변수의 피어슨 상관계수이다.\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "단순회귀분석에서 결정계수의 제곱근이 반응변수와 설명변수의 피어슨 상관계수이다.",
+    "original_question": "피어슨 상관계수에 관한 설명으로 옳음 것은?"
+  },
+  {
+    "id": 86,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 학문 중심 교육과정에 대한 설명으로 옳지 않은 것은?\nA) 경험을 통한 생활 적응학습을 강조한 다 .\nB) 지식의 구조를 중요시한 다 .\nC) 나선형 교육과정으로 내용을 조직한 다 .\nD) 발견 학습을 강조한 다 .",
+    "input": "",
+    "category": "Education",
+    "config": "Education",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "경험을 통한 생활 적응학습을 강조한 다 .",
+    "original_question": "학문 중심 교육과정에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 87,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n고용보험법상 고용보험 피보험자격의 취득일 · 상실일에 관한 설명으로 옳은 것은?\nA) 고용보험의 적용제외 근로자이었던 자가 고용보험법의 적용을 받게 된 경우에는 그 적용을 받게 된 날의 다음 날에 피보험자격을 취득한 것으로 본다.\nB) 피보험자가 고용보험의 적용제외 근로자에 해당하게 된 경우에는 그 적용제외 대상자가 된 날에 피보험 자격을 상실한다.\nC) 보험관계 성립일 전에 고용된 근로자의 경우에는 고용된 날에 피보험자격을 취득한 것으로 본다.\nD) 피보험자가 사망한 경우에는 사망한 날에 피보험자격을 상실한다.",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "피보험자가 고용보험의 적용제외 근로자에 해당하게 된 경우에는 그 적용제외 대상자가 된 날에 피보험 자격을 상실한다.",
+    "original_question": "고용보험법상 고용보험 피보험자격의 취득일 · 상실일에 관한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 88,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\nPATCH(PlannedApp roachToCommu nity Health) 모형에서 우선순위를 설정하는 평가기준은?\nA) 경제성, 자원 이용 가능성\nB) 건강 문제의 중요성, 변화 가능성\nC) 문제 해결 가능성, 주민의 관심도\nD) 건강 문제의 심각도, 사업의 추정 효과",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "건강 문제의 중요성, 변화 가능성",
+    "original_question": "PATCH(PlannedApp roachToCommu nity Health) 모형에서 우선순위를 설정하는 평가기준은?"
+  },
+  {
+    "id": 89,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 지속가능발전을 위한 관점에서 기술중시주의(technocentrism) 환경관 중 조화론자(accommodator)의 이념이 아닌 것은?\nA) 환경보호와 경제성장의 조화 추구\nB) 과학기술과 시장경제 원리에 대한 맹목적 의존에 비판 시각\nC) 환경보호를 위한 경제적 수단 도입 옹호\nD) 환경문제에 대한 적극적인 대중 참여지지",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "환경문제에 대한 적극적인 대중 참여지지",
+    "original_question": "지속가능발전을 위한 관점에서 기술중시주의(technocentrism) 환경관 중 조화론자(accommodator)의 이념이 아닌 것은?"
+  },
+  {
+    "id": 90,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\nB Class '128.10.0.0' 주소를 갖는 곳에서 Host 수 150개, 물리적인 망 100개를 구성할 경우 잘못된 것은?\nA) 물리적인 망 구조를 고려할 필요 없이 host ID 부분에 1~150까지 주소를 할당한다.\nB) 물리적인 망 100개가 구성되므로 라우터도 100대가 필요하고 이에 대해 개별적인 host주소를 지정하여 관리한다.\nC) 150개 호스트 사이에 있는 모든 라우터는 각 호스트가 존재하는 위치를 알아야 한다.\nD) 새로운 호스트가 추가되면 라우터의 라우팅 정보를 갱신해야 한다.",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "물리적인 망 100개가 구성되므로 라우터도 100대가 필요하고 이에 대해 개별적인 host주소를 지정하여 관리한다.",
+    "original_question": "B Class '128.10.0.0' 주소를 갖는 곳에서 Host 수 150개, 물리적인 망 100개를 구성할 경우 잘못된 것은?"
+  },
+  {
+    "id": 91,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 밑줄 친 ‘왕’의 재위 기간에 있었던 사실로 옳은 것은? 영동대장군인 백제사마왕은 나이가 62세 되는 계묘년 5월 임진일인 7일에 돌아가셨다.을 사년 8월 갑신일인 12일에 안장하여 대묘에 올려 모시며, 기록하기를 이처럼 한다.\nA) 16등급의 관 등을 마련하고, 공복을 제정하였다.\nB) 수도는 5부, 지방은 5방으로 나누어 정비하였다.\nC) 왕족을 파견하여 지방에 대한 통제를 강화하였다.\nD) 남으로 마한을 통합하고, 북으로 고구려 평양성을 공격하였다.",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "남으로 마한을 통합하고, 북으로 고구려 평양성을 공격하였다.",
+    "original_question": "밑줄 친 ‘왕’의 재위 기간에 있었던 사실로 옳은 것은? 영동대장군인 백제사마왕은 나이가 62세 되는 계묘년 5월 임진일인 7일에 돌아가셨다.을 사년 8월 갑신일인 12일에 안장하여 대묘에 올려 모시며, 기록하기를 이처럼 한다."
+  },
+  {
+    "id": 92,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 농어촌 등 보건의료를 위한 특별조치 법령상 보건진료 전담공무원에 대한 설명으로 옳지 않은 것은?\nA) 보수교육기간은 매년 21시간 이상으로 한다.\nB) 특별자치시장 ㆍ 특별자치도지사 ㆍ시장 ㆍ군수 또는 구청장이 근무 지역을 지정하여 임용한 다 .\nC) 간호사 ㆍ조산사 면허를 가진 사람으로서 보건복지부 장관이 실시하는 16주 이상의 직무교육을 받은 사람이어야 한다.\nD) 근무지역으로 지정받은 의료 취약지역에서 질병 ㆍ부상의 악화 방지를 위한 처치 등의 경미한 의료행위를 할 수 있다.\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "C",
+    "gold_text": "간호사 ㆍ조산사 면허를 가진 사람으로서 보건복지부 장관이 실시하는 16주 이상의 직무교육을 받은 사람이어야 한다.",
+    "original_question": "농어촌 등 보건의료를 위한 특별조치 법령상 보건진료 전담공무원에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 93,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 컴퓨터 범죄에 관한 관리적 안전대책으로 옳지 않은 것은?\nA) 중요한 데이터의 경우 특정 직급 이상만 접근할 수 있도록 키(key)나 패스워드 등을 부여한다.\nB) 컴퓨터실과 파일 보관장소는 허가받은 자만 출입할 수 있도록 통제한다.\nC) 근무자들에 대하여 정기적인 배경조사를 실시한다.\nD) 회사 내부의 컴퓨터 기술자, 사용자, 프로그래머의 기능을 분리한다.\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "B",
+    "gold_text": "컴퓨터실과 파일 보관장소는 허가받은 자만 출입할 수 있도록 통제한다.",
+    "original_question": "컴퓨터 범죄에 관한 관리적 안전대책으로 옳지 않은 것은?"
+  },
+  {
+    "id": 94,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 이용자 측면에서의 택배서비스 특징에 관한 설명으로 옳지 않은 것은?\nA) 소형ㆍ소량화물을 위한 운송체계\nB) 공식적인 계약에 따른 개인 보증제도\nC) 규격화된 포장서비스 제공\nD) 단일운임ㆍ요금체계로 경제성 있는 서비스 제공",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "공식적인 계약에 따른 개인 보증제도",
+    "original_question": "이용자 측면에서의 택배서비스 특징에 관한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 95,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n부가가치세 법령상 납부세액을 계산할 때 매출세액에서 공제하지 아니하는 매입세액이 아닌 것은?\nA) 부가가치세법 제32조에 따라 발급받은 세금계산서의 필요적 기재사항 중 일부가 착오로 사실과 다르게 적혔으나 그 세금 계산서에 적힌 나머지 필요적 기재사항으로 보아 거래 사실이 확인되는 경우의 매입세액\nB) 사업과 직접 관련이 없는 지출로서 부가가치세법 시행령 으로 정하는 것에 대한 매입세액\nC) 접대비 및 이와 유사한 비용으로서 부가가치세법 시행령 으로 정하는 비용의 지출에 관련된 매입세액\nD) 면세사업 등에 관련된 매입세액 세 법 나 책형 3쪽",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "부가가치세법 제32조에 따라 발급받은 세금계산서의 필요적 기재사항 중 일부가 착오로 사실과 다르게 적혔으나 그 세금 계산서에 적힌 나머지 필요적 기재사항으로 보아 거래 사실이 확인되는 경우의 매입세액",
+    "original_question": "부가가치세 법령상 납부세액을 계산할 때 매출세액에서 공제하지 아니하는 매입세액이 아닌 것은?"
+  },
+  {
+    "id": 96,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n구간 [0, 1]에서 연속인 확률변수  의 확률밀도함수가 f(x)=1 일 때, x 의 평균은?\nA) 1/3\nB) 1/2\nC) 1\nD) 2",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "1/2",
+    "original_question": "구간 [0, 1]에서 연속인 확률변수  의 확률밀도함수가 f(x)=1 일 때, x 의 평균은?"
+  },
+  {
+    "id": 97,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 논에 발생하는 1년생 잡초를 방제할 목적으로 사용되는 제초제가 아닌 것은?\n선택지:\nA) 벤타존(Bentazon)액제\nB) 부타(Butachlor)유제\nC) 모리스(Molinate)입제\nD) 알라크로(Alachlor)유제",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "알라크로(Alachlor)유제",
+    "original_question": "논에 발생하는 1년생 잡초를 방제할 목적으로 사용되는 제초제가 아닌 것은?"
+  },
+  {
+    "id": 98,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 지방세기본법 상서류의 송달에 대한 설명으로 옳지 않은 것은?\nA) 서류의 송달을 받아야 할 자가 전자송달을 신청하였더라도 지방세 정보통신망의 장애로 인하여 전자 송달을 할 수 없는 경우에는 교부 또는 우 편의 방법으로 송달할 수 있다.\nB) 서류를 송달하는 경우에 송달받을 자가 주소 또는 영업소를 이전하였을 때에는 주민등록표 등으로 확인하고 그 이전한 장소에 송달하여야 한다.\nC) 연대 납세의무자에 대한 납세의 고지와 독촉에 관한 서류의 송달은 연대 납세의무자 중지방세를 징수하기 유리한 자에게 교부의 방법으로 하여야 한다.\nD) 서류를 교부하였을 때에는 송달서에 수령인의 서명 또는 날인을 받아야 하는데 , 수령인이 서명 또는 날인을 거부하면 그 사실을 송달서에 적어야 한다.",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "연대 납세의무자에 대한 납세의 고지와 독촉에 관한 서류의 송달은 연대 납세의무자 중지방세를 징수하기 유리한 자에게 교부의 방법으로 하여야 한다.",
+    "original_question": "지방세기본법 상서류의 송달에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 99,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n유통업체가 활용하는 자체 브랜드(PB: private brand)의 유형으로 가장 옳지 않은 것은?\nA) 제조업체 브랜드의 외형이나 명칭을 모방한 저가브랜드사용료를 지불한 제조업체 브랜드의 라이센스 브랜드\nB) 가격에 민감한 세분시장을 표적으로 하는 저가 브랜드\nC) 제조업체 브랜드와 품질과 가격에서 경쟁하는 프리미엄 브랜드\nD) 사용료를 지불한 제조업체 브랜드의 라이센스 브랜드",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "사용료를 지불한 제조업체 브랜드의 라이센스 브랜드",
+    "original_question": "유통업체가 활용하는 자체 브랜드(PB: private brand)의 유형으로 가장 옳지 않은 것은?"
+  },
+  {
+    "id": 100,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 개인신용정보법에 의거한 텔레마케팅 시 사용될 수 없는 데이터베이스는?\nA) 자사에서 이벤트를 통해 고객의 동의를 구한 데이터베이스\nB) 자사의 기존고객 데이터베이스\nC) 타사 고객 데이터베이스\nD) 제휴사와의 이벤트를 통해 고객의 동의를 구한 고객데이터베이스\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "C",
+    "gold_text": "타사 고객 데이터베이스",
+    "original_question": "개인신용정보법에 의거한 텔레마케팅 시 사용될 수 없는 데이터베이스는?"
+  },
+  {
+    "id": 101,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 단색화 장치의 성능을 결정하는 요소로서 가장 거리가 먼 것은?\n[선택지] A) 복사선의 순도 / B) 근접파장 분해능력 / C) 복사선의 산란효율 / D) 스펙트럼의 띠 너비\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "복사선의 산란효율",
+    "original_question": "단색화 장치의 성능을 결정하는 요소로서 가장 거리가 먼 것은?"
+  },
+  {
+    "id": 102,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: (가) 인물에 대한 설명으로 옳은 것은? (가)가/이 귀산 등에게 말하기를 “세속에도 5계가 있으니, 첫째는 충성으로써 임금을 섬기는 것, 둘째는 효도로써 어버이를 섬기는 것, 셋째는 신의로써 벗을 사귀는 것, 넷째는 싸움에 임하여 물러서지 않는 것, 다섯째는 생명 있는 것을 죽이 되가려서 한다는 것이다. 그대들은 이를 실행함에 소홀하지 말라.”라고 하였다. －삼국사기－\n선택지:\nA) 모든 것이 한마음에서 나온다는 일심사상을 제시하였다.\nB) 화엄사상을 연구하여 화엄일승법계도 를 작성하였다.\nC) 왕에게 수나라에 군사를 청하는 글을 지어 바쳤다.\nD) 인도를 여행하여 왕오천축국전을 썼다.",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "C",
+    "gold_text": "왕에게 수나라에 군사를 청하는 글을 지어 바쳤다.",
+    "original_question": "(가) 인물에 대한 설명으로 옳은 것은? (가)가/이 귀산 등에게 말하기를 “세속에도 5계가 있으니, 첫째는 충성으로써 임금을 섬기는 것, 둘째는 효도로써 어버이를 섬기는 것, 셋째는 신의로써 벗을 사귀는 것, 넷째는 싸움에 임하여 물러서지 않는 것, 다섯째는 생명 있는 것을 죽이 되가려서 한다는 것이다. 그대들은 이를 실행함에 소홀하지 말라.”라고 하였다. －삼국사기－"
+  },
+  {
+    "id": 103,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 텔레마케팅의 성장 배경에 관한 설명 중 “신용카드의 보급으로 고객 정보의 취득과 수요 창출의 효과”를 고려한 측면은?\n선택지:\nA) 기술적 측면\nB) 사회적 측면\nC) 소비자 측면\nD) 생산자 측면",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "A",
+    "gold_text": "기술적 측면",
+    "original_question": "텔레마케팅의 성장 배경에 관한 설명 중 “신용카드의 보급으로 고객 정보의 취득과 수요 창출의 효과”를 고려한 측면은?"
+  },
+  {
+    "id": 104,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n입제(粒劑)제초제의 장점은 ?\nA) 경엽처리에 적당하다.\nB) 물이나 바람에 쉽게 이동한다.\nC) 큰 입자는 작물잎에 붙지 않아 약해를 입지 않는다.\nD) 균일하게 살포할 수 있다.",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "큰 입자는 작물잎에 붙지 않아 약해를 입지 않는다.",
+    "original_question": "입제(粒劑)제초제의 장점은 ?"
+  },
+  {
+    "id": 105,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 소반 설정의 조건 중 틀린 것은?\nA) 지종 구분이 상이할 때\nB) 입목지 및 미입목지\nC) 천연계 즉 하천, 도로, 방화선\nD) 임령 및 지위의 차이가 현저할 때",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "천연계 즉 하천, 도로, 방화선",
+    "original_question": "소반 설정의 조건 중 틀린 것은?"
+  },
+  {
+    "id": 106,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n생물 개체군 성장곡선에 대한 설명으로 틀린 것은?\nA) J자형, S자형 성장곡선이 나타난다.\nB) J자형 성장곡선은 외부 환경요인에 의해 조절된다.\nC) S자형 성장곡선은 불안정한 하등생물상에서 보여 진다.\nD) 수용한계(수용능력 K)는 생물적 요인과 비생물적 요인에 의해 영향을 받아 시간에 따라 급격히 변화할 수 있다.",
+    "input": "",
+    "category": "Ecology",
+    "config": "Ecology",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "S자형 성장곡선은 불안정한 하등생물상에서 보여 진다.",
+    "original_question": "생물 개체군 성장곡선에 대한 설명으로 틀린 것은?"
+  },
+  {
+    "id": 107,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n전화조사를 통한 자료수집을 할 때 조사자의 기만행위를 파악하기 위해 시장조사 진행자가 수행해야 하는 절차는?\nA) 오리엔테이션(orientation)\nB) 실사(field work)\nC) 검증(validation)\nD) 분석(analysis)",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "검증(validation)",
+    "original_question": "전화조사를 통한 자료수집을 할 때 조사자의 기만행위를 파악하기 위해 시장조사 진행자가 수행해야 하는 절차는?"
+  },
+  {
+    "id": 108,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 소비자가 서비스 구매의 의사결정과정에서 접할 수 있는 일반적인 위험의 유형에 관한설명으로 틀린 것은?\n[선택지] A) 재무적 위험 - 구매가 잘못되었거나 서비스가 제대로 수행되지 않았을 때 발생할 수 있는 금전적인 손실 / B) 물리적 위험 - 구매했던 의도와 달리 제대로 기능을 발휘하지 않을 가능성 / C) 사회적 위험 - 구매로 인해 소비자의 사회적인 지위가 손상 받을 가능성 / D) 심리적 위험 - 구매로 인해 소비자의 자존심이 손상 받을 가능성\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "물리적 위험 - 구매했던 의도와 달리 제대로 기능을 발휘하지 않을 가능성",
+    "original_question": "소비자가 서비스 구매의 의사결정과정에서 접할 수 있는 일반적인 위험의 유형에 관한설명으로 틀린 것은?"
+  },
+  {
+    "id": 109,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 내부회계관리제도에 대한 설명으로 옳지 않은 것은?\nA) 내부회계관리제도는 재무정보의 신뢰성 확보를 목적으로 한다.\nB) 내부회계관리제도의 설계 및 운영책임은 대표이사와 외부 회계감사인에게 있다.\nC) 내부회계관리제도는 통제환경, 위험평가, 통제활동, 정보 및 의사소통, 모니터링으로 구성된다.\nD) 내부회계관리제도는 자산의 보호 및 부정방비 프로그램이 포함된다.",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "내부회계관리제도의 설계 및 운영책임은 대표이사와 외부 회계감사인에게 있다.",
+    "original_question": "내부회계관리제도에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 110,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 헤테로 원자에 선택적이며 일반적으로 FID보다 감도가 좋고 동적 범위가 작은 NPD 검출기에 사용되는 원소는?\nA) S\nB) Cs\nC) Ru\nD) Re",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "Ru",
+    "original_question": "헤테로 원자에 선택적이며 일반적으로 FID보다 감도가 좋고 동적 범위가 작은 NPD 검출기에 사용되는 원소는?"
+  },
+  {
+    "id": 111,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 소득세 법령상 거주자의 연금소득에 대한 설명으로 옳지 않은 것은?\nA) 연금계좌에서 인출된 금액이 연금수령 한도를 초과하는 경우에는 연금 외 수령분이 먼저 인출되고 그 다음으로 연금수령분이 인출되는 것으로 본다.\nB) 종합소득이 있는 거주자가 공적연금 관련법에 따른 기여금 또는 개인부담금을 납입한 경우에는 해당 과세기간의 종합 소득금액에서 그 과세기간에 납입한 연금보험료를 공제한다.\nC) 공적연금 소득을 지급하는 자가연금소득의 일부 또는 전부를 지연하여 지급하면서 지연 지급에 따른 이자를 함께 지급하는 경우 해당이자는 공적연금 소득으로 본다.\nD) 소득세법 제59조의 3제1항에 따라 세액공제를 받은 연금계좌 납입액 및 연금계좌의 운용실적에 따라 증가된 금액을 그 소득의 성격에도 불구하고 연금 외 수령한 소득은 기타소득으로 본다.",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "연금계좌에서 인출된 금액이 연금수령 한도를 초과하는 경우에는 연금 외 수령분이 먼저 인출되고 그 다음으로 연금수령분이 인출되는 것으로 본다.",
+    "original_question": "소득세 법령상 거주자의 연금소득에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 112,
+    "instruction": "아래 4개 선택지의 사실 여부를 검증하시오. 각 선택지에 대해 '○(맞음)' 또는 '×(틀림)'을 표시하고, 정확한 근거를 한 문장으로 제시하시오.\n\n질문: 학교보건법령상 학교 환경위생 기준을 충족하지 못한 것은?\nA) 소음 : 40dB(교사 내)\nB) 인공조명 : 150lux(교실 책상면 기준)\nC) 비교습도 : 50%\nD) 이산화탄소 : 550ppm(교실)",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "fact_check_list",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "인공조명 : 150lux(교실 책상면 기준)",
+    "original_question": "학교보건법령상 학교 환경위생 기준을 충족하지 못한 것은?"
+  },
+  {
+    "id": 113,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 집합보험에 관한 설명으로 옳은 것은? (다툼이 있으면 판례에 따름)\nA) 집합보험에서는 피보험자의 가족과 사용인의 물건도 보험의 목적에 포함된다.\nB) 집합보험 중에서 보험의 목적이 특정되어 있는 것을 담보하는 보험을 총괄보험이라고 하며, 보험목적의 일부 또는 전부가 수시로 교체될 것을 예정하고 있는 보험을 특정보험이라 한다.\nC) 집합된 물건을 일괄하여 보험의 목적으로 한 때에는 그 목적에 속한 물건이 보험기간 중에 수시로 교체된 경우에 보험사고의 발생 시에 현존한 물건에 대해서는 보험의 목적에서 제외된 것으로 한다.\nD) 집합보험에서 보험목적의 일부에 대해서 고지의무 위반이 있는 경우, 보험자는 원칙적으로 계약 전체를 해지할 수 있다.",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "A",
+    "gold_text": "집합보험에서는 피보험자의 가족과 사용인의 물건도 보험의 목적에 포함된다.",
+    "original_question": "집합보험에 관한 설명으로 옳은 것은? (다툼이 있으면 판례에 따름)"
+  },
+  {
+    "id": 114,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n개인들은 조직, 집단 및 타인과의 서로 다른 이해와 선호체계를 갖고 있기 때문에 쌍방 간의 거래가 있는 노동계약에서는 완전한 계약이 일어나지 않는다. 이러한 현상이 일어나는 설명요인이 아닌 것은?\nA) 제한된 합리성\nB) 조정문제\nC) 역선택\nD) 도덕적 해이",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "조정문제",
+    "original_question": "개인들은 조직, 집단 및 타인과의 서로 다른 이해와 선호체계를 갖고 있기 때문에 쌍방 간의 거래가 있는 노동계약에서는 완전한 계약이 일어나지 않는다. 이러한 현상이 일어나는 설명요인이 아닌 것은?"
+  },
+  {
+    "id": 115,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: Y는 20세 이상의 한국국적을 가지고 있는 성인의 신장이 160cm와 180cm 사이에 있으면 1, 그렇지 않으면 0의 값을 갖는 성인 집단에서 크기가 20인 확률표본 y1, y2, ..., y20을 추출하여 얻은 통계량 Z= 의 분포는?\nA) 정규분포\nB) 포아송분포\nC) 이항분포\nD) 초기하분포\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "C",
+    "gold_text": "이항분포",
+    "original_question": "Y는 20세 이상의 한국국적을 가지고 있는 성인의 신장이 160cm와 180cm 사이에 있으면 1, 그렇지 않으면 0의 값을 갖는 성인 집단에서 크기가 20인 확률표본 y1, y2, ..., y20을 추출하여 얻은 통계량 Z= 의 분포는?"
+  },
+  {
+    "id": 116,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n신뢰수준(confidence level)에 대한 설명으로 틀린 것은?\nA) 신뢰구간에 확신하는 정도를 의미한다\nB) 신뢰수준은 연구자가 결정한다\nC) 신뢰수준이 95%라는 의미는 표본오차가 ±5%라는 의미이다\nD) 신뢰수준 높이면 신뢰구간은 넓어진다",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "신뢰수준 높이면 신뢰구간은 넓어진다",
+    "original_question": "신뢰수준(confidence level)에 대한 설명으로 틀린 것은?"
+  },
+  {
+    "id": 117,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n3×3 라틴방격법에서 오차변동 SE가 24.4 일 때, VE 값은?\nA) 6.10\nB) 8.13\nC) 12.20\nD) 24.40",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "C",
+    "gold_text": "12.20",
+    "original_question": "3×3 라틴방격법에서 오차변동 SE가 24.4 일 때, VE 값은?"
+  },
+  {
+    "id": 118,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n간호․간병통합서비스에 대한 설명으로 옳지 않은 것은?\nA) 일정 기준 조건을 갖춘 입원 병동 단위로 운영한 다 .\nB) 입원료는 의학 관리료와 간호관리료를 합한 총액이다.\nC) 환자의 중증도와 간호 필요도를 측정하여 국민건강보험공단에 제출한 다 .\nD) 간호사의 지도 ․ 감독 하에 간호조무사가 환자의 기 본적인 일상생활을 보조할 수 있다.",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "입원료는 의학 관리료와 간호관리료를 합한 총액이다.",
+    "original_question": "간호․간병통합서비스에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 119,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 스택(Stack)의 응용 분야와 거리가 먼 것은?\nA) 인터럽트의 처리\nB) 수식의 계산\nC) 서브루틴의 복귀번지 저장\nD) 운영체제의 작업 스케줄링\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "D",
+    "gold_text": "운영체제의 작업 스케줄링",
+    "original_question": "스택(Stack)의 응용 분야와 거리가 먼 것은?"
+  },
+  {
+    "id": 120,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n관세법 제118조 제1항에서 세관장은 관세법 제38조의 3제6항 또는 관세법 제39조 제2항에 따라 납부세액이나 납부하여야 하는 세액에 미치지 못한 금액을 징수하려는 경우에 미리 납세의무자에게 그 내용을 서면으로 통지하여야 하는데 , 과세전 서면 통지를 생략하는 경우가 있다 이에 해당하지 않는 것은?\nA) 관 세법 제28조 제2항에 따라 납세의무자가 확정가격을 신고한 경우\nB) 관세법 제270조에 따른 관세포탈죄로 고발되어 포탈 세액을 징수하는 경우\nC) 통지하려는 날부터 3개월 이내에 관 세법 제22조에 따른 관세 징수의 소멸시효가 완성되는 경우\nD) 관세법 제38조 제2항 단서에 따라 수입신고 수리 전에 세액을",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "C",
+    "gold_text": "통지하려는 날부터 3개월 이내에 관 세법 제22조에 따른 관세 징수의 소멸시효가 완성되는 경우",
+    "original_question": "관세법 제118조 제1항에서 세관장은 관세법 제38조의 3제6항 또는 관세법 제39조 제2항에 따라 납부세액이나 납부하여야 하는 세액에 미치지 못한 금액을 징수하려는 경우에 미리 납세의무자에게 그 내용을 서면으로 통지하여야 하는데 , 과세전 서면 통지를 생략하는 경우가 있다 이에 해당하지 않는 것은?"
+  },
+  {
+    "id": 121,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n유형자산 취득 후의 지출은 자본적 지출과 수익적 지출로 구분할 수 있다. 수익적 지출을 자본적 지출로 잘못 처리한 경우 재무제표에 미치는 영향은? (2점)\nA) 이익의 과소계상\nB) 자본의 과소계상\nC) 부채의 과대계상\nD) 자산의 과대계상",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "자산의 과대계상",
+    "original_question": "유형자산 취득 후의 지출은 자본적 지출과 수익적 지출로 구분할 수 있다. 수익적 지출을 자본적 지출로 잘못 처리한 경우 재무제표에 미치는 영향은? (2점)"
+  },
+  {
+    "id": 122,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n질량분석계의 시료 도입장치가 아닌 것은?\nA) 배치식\nB) 연속식\nC) 직접식\nD) 모세관 전기이동",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "연속식",
+    "original_question": "질량분석계의 시료 도입장치가 아닌 것은?"
+  },
+  {
+    "id": 123,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 도스(MS-DOS)의 COMMAND.COM에서 직접 처리되는 명령어가 아닌 것은?\nA) DIR\nB) CLS\nC) COPY\nD) DISKCOPY",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "DISKCOPY",
+    "original_question": "도스(MS-DOS)의 COMMAND.COM에서 직접 처리되는 명령어가 아닌 것은?"
+  },
+  {
+    "id": 124,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n(가) 단체의 활동에 대한 설명으로 옳은 것은? 탑 골공원에 모인 수많은 학생과 시민이 독립선언식을 거행하고 만세를 부르며 거리를 행진하였다. 이후 만세시위는 전국으로 확산하였다.이 운동을 계기로 독립운동가 사이에는 독립운동을 더욱 조직적으로 전개하자는 공감대가 형성되어(가)가/이 만들어졌다.(가)는/은구미 위원부를 설치하는 등 적극적으로 독립운동을 펼쳐나갔다.\nA) 고종이 홍범 14조를 발표하였다.\nB) 일본의 운요호가 초지진을 포격하였다.\nC) 오페르트가 남연군의 묘도굴을 시도하였다.\nD) 차별 대우에 불만을 품은 군인이 임오군란을 일으켰다.",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "오페르트가 남연군의 묘도굴을 시도하였다.",
+    "original_question": "(가) 단체의 활동에 대한 설명으로 옳은 것은? 탑 골공원에 모인 수많은 학생과 시민이 독립선언식을 거행하고 만세를 부르며 거리를 행진하였다. 이후 만세시위는 전국으로 확산하였다.이 운동을 계기로 독립운동가 사이에는 독립운동을 더욱 조직적으로 전개하자는 공감대가 형성되어(가)가/이 만들어졌다.(가)는/은구미 위원부를 설치하는 등 적극적으로 독립운동을 펼쳐나갔다."
+  },
+  {
+    "id": 125,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 관세법령상 관세의 감면에 대한 설명으로 옳지 않은 것은?\n선택지:\nA) 법률에 의하여 관세를 면제하는 경우 면제되는 관세의 범위에 대하여 특별한 규정이 없는 때에는 상계관세의 세율은 면제되는 관세의 범위에 포함되지 아니한다.\nB) 특정 연구기관 육성법 에 의한 연구기관이 연구ㆍ개발 대상 물품을 제조하기 위하여 사용할 물품이 수입될 때에는 그 관세를 면제한다.\nC) 정부와 체결한 사업 계약을 수행하기 위하여 외국 계약자가 계약 조건에 따라 수입하는 업무용품이 수입될 때에는 그 관세를 면제한다.\nD) 우리나라 선박 이 외국 정부의 허가를 받아 외국의 영해에서 포획한 수산물을 원료로 하여 우리나라 선박에서 제조한 물품이 수입될 때에는 그 관세를 면제할 수 있다.",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "특정 연구기관 육성법 에 의한 연구기관이 연구ㆍ개발 대상 물품을 제조하기 위하여 사용할 물품이 수입될 때에는 그 관세를 면제한다.",
+    "original_question": "관세법령상 관세의 감면에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 126,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 경비업법령상 경비협회에 관한 설명으로 옳은 것은?\nA) 경비업자는 3인 이상이 발기인이 되어 경비협회를 설립할 수 있다.\nB) 경비협회에 관하여 경비업법에 특별한 규정이 있는 것을 제외하고는 민법 중 재단법인에 관한 규정을 준용한다.\nC) 경비협회는 경비업자의 손해배상책임 보장과 소속 경비원의 고용안정 보장을 위하여 공제사업을 운영할 수 있다.\nD) 경비협회의 업무에는 경비원의 후생ㆍ복지에 관한 사항 외에도 경비진단에 관한 사항도 포함된다.",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "경비협회는 경비업자의 손해배상책임 보장과 소속 경비원의 고용안정 보장을 위하여 공제사업을 운영할 수 있다.",
+    "original_question": "경비업법령상 경비협회에 관한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 127,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n고객의 욕구를 충족시키기 위한 응대의 자세로서 부적당한 것은?\nA) 어떠한 경우이든 고객의 말, 시간, 신분 등을 무시하지 않는다.\nB) 고객이 말하는 사실과 감정, 의도 등을 파악하기위해 적극적인 자세로 듣는다.\nC) 고객의 이야기를 끝까지 듣고 여러 해결방법 중 한가지만 제시하여 신속한 응대가 이루어지도록 한다.\nD) 고객의 지식, 경험 등을 칭찬하고 감사를 전한다.",
+    "input": "",
+    "category": "Marketing",
+    "config": "Marketing",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "C",
+    "gold_text": "고객의 이야기를 끝까지 듣고 여러 해결방법 중 한가지만 제시하여 신속한 응대가 이루어지도록 한다.",
+    "original_question": "고객의 욕구를 충족시키기 위한 응대의 자세로서 부적당한 것은?"
+  },
+  {
+    "id": 128,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: (가)～(라)는 동학농민운동과 관련된 사실이 다 . 이를 시 기 순으로 바르게 나열한 것은? (가)농민군이 정부와 전주화약을 맺었다 .(나) 농민군이 우금치에서 전투를 벌였다 .(다) 농민군이 황토현에서 관군을 물리쳤다 .(라) 전봉준 등이 농민을 모아 고부 관아를 습격하였다 .\nA) (다)－(가)－(라)－(나)\nB) (다)－(라)－(나)－(가)\nC) (라)－(가)－(나)－(다)\nD) (라)－(다)－(가)－(나)\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "D",
+    "gold_text": "(라)－(다)－(가)－(나)",
+    "original_question": "(가)～(라)는 동학농민운동과 관련된 사실이 다 . 이를 시 기 순으로 바르게 나열한 것은? (가)농민군이 정부와 전주화약을 맺었다 .(나) 농민군이 우금치에서 전투를 벌였다 .(다) 농민군이 황토현에서 관군을 물리쳤다 .(라) 전봉준 등이 농민을 모아 고부 관아를 습격하였다 ."
+  },
+  {
+    "id": 129,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n개체-관계(Entity-Relational) 모델에 대한 설명으로 옳지 않은 것은?\nA) 1976년 P.Chen에 의해 처음으로 제안되었다.\nB) E-R 모델이 널리 사용되는 이유 중의 하나는 데이터베이스 응용 스키마 정의를 나타내는 것과 관련된 다이어그램 기법이기 때문이다.\nC) 개체 타입(Entity Type)과 이들간의 관계 타입(Relationship Type)을 이용해서 현실 세계를 개념적으로 표현한다.\nD) E-R Diagram에 사용되는 요소들은 개체 집합을 나타내는 사각형, 관계 집합을 나타내는 이중 화살표 등으로 구성된다.",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "E-R Diagram에 사용되는 요소들은 개체 집합을 나타내는 사각형, 관계 집합을 나타내는 이중 화살표 등으로 구성된다.",
+    "original_question": "개체-관계(Entity-Relational) 모델에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 130,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n甲보험회사의 화재보험 약관에는 보험계약자에게 설명해야 하는 중요한 내용을 포함하고 있으나 甲회사가 이를 설명하지 않고 보험계약을 체결하였다. 이에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)\nA) 보험계약이 성립한 날로부터 1개월이 된 시점이라면 보험계약자는 보험계약을 취소할 수 있다.\nB) 甲보험회사는 화재보험약관을 보험계약자에게 교부해야 한다.\nC) 보험계약이 성립한 날로부터 4개월이 된 시점이라면 보험계약자는 보험계약을 취소할 수 없다.\nD) 보험계약자가 보험계약을 취소하지 않았다면 甲보험회사는 중요한 약관조항을 계약의 내용으로 주장할 수 있다.",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "보험계약자가 보험계약을 취소하지 않았다면 甲보험회사는 중요한 약관조항을 계약의 내용으로 주장할 수 있다.",
+    "original_question": "甲보험회사의 화재보험 약관에는 보험계약자에게 설명해야 하는 중요한 내용을 포함하고 있으나 甲회사가 이를 설명하지 않고 보험계약을 체결하였다. 이에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)"
+  },
+  {
+    "id": 131,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 파견근로자보호 등에 관한 법률상 사용사업주가 파견근로자를 직접 고용할 의무가 발생하는 경우가 아닌 것은?\n선택지:\nA) 고용노동부장관의 허가를 받지 않고 근로자파견 사업을 하는 자로부터 근로자파견의 역무를 제공받은 경우\nB) 제조업의 직접생산공정업무에서 일시적·간헐적으로 사용기간 내에 파견근로자를 사용한 경우\nC) 건설공사현장에서 이루어지는 업무에서 부상으로 결원이 생겨 파견근로자를 사용한 경우\nD) 건설공사현장에서 이루어지는 업무에서 연차 유급휴가로 결원이 생겨 파견근로자를 사용한 경우",
+    "input": "",
+    "category": "Psychology",
+    "config": "Psychology",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "제조업의 직접생산공정업무에서 일시적·간헐적으로 사용기간 내에 파견근로자를 사용한 경우",
+    "original_question": "파견근로자보호 등에 관한 법률상 사용사업주가 파견근로자를 직접 고용할 의무가 발생하는 경우가 아닌 것은?"
+  },
+  {
+    "id": 132,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n목표관리(MBO)에 대한 설명으로 옳지 않은 것은?\nA) 구체적인 목표와 측정 방법을 계획함으로써 조직성과를 향상 시킨다.\nB) 단기 목표에 치중하여 조직의 장기 목표에 지장을 초래할 수 있다.\nC) 객관적인 직무수행평가와 통제활동을 용이하게 돕는다.\nD) 성과의 질적 측면을 강조함으로써 계량적 목표 측정을 소홀히 한다.",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "D",
+    "gold_text": "성과의 질적 측면을 강조함으로써 계량적 목표 측정을 소홀히 한다.",
+    "original_question": "목표관리(MBO)에 대한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 133,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 약제 50%를 0.05%로 희석하여 10a당 5말로 살포하려고 할 때 약제의 소요량은? (단, 비중은 0.7이다)\n선택지:\nA) 140cc\nB) 144cc\nC) 129cc\nD) 164cc",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "C",
+    "gold_text": "129cc",
+    "original_question": "약제 50%를 0.05%로 희석하여 10a당 5말로 살포하려고 할 때 약제의 소요량은? (단, 비중은 0.7이다)"
+  },
+  {
+    "id": 134,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 정치․행정이 원론에 대한 설명으로 옳은 것은?\nA) 정당정치의 개입으로부터 자유로운 행정영역을 강조하였다.\nB) 1930년대 뉴딜정책은 정치․행정이 원론이 등장하게 된 중요 배경이다.\nC) 과학적 관리론과 행정개혁운동은 정치․행정이 원론의 한계를 지적하였다.\nD) 정치․행정이 원론을 대표하는 애플 비(Appleby)는 정치와 행정이 단절적이라고 보았다.\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "A",
+    "gold_text": "정당정치의 개입으로부터 자유로운 행정영역을 강조하였다.",
+    "original_question": "정치․행정이 원론에 대한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 135,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 소매업을 영위하는 (주)한공의 손익계산서상 판매비와관리비에 해당하는 것은?\n선택지:\nA) 이자비용\nB) 감가상각비\nC) 유형자산처분손실\nD) 재고자산감모손실",
+    "input": "",
+    "category": "Economics",
+    "config": "Economics",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "감가상각비",
+    "original_question": "소매업을 영위하는 (주)한공의 손익계산서상 판매비와관리비에 해당하는 것은?"
+  },
+  {
+    "id": 136,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n우리나라 제4차 국민건강증진종합계획 (HealthPlan2020)의 총괄 목표는?\nA) 안전한 보건환경과 건강생활실천\nB) 건강수명 연장과 건강 형평성 제고\nC) 예방 중심 상병관리와 만성 퇴행성 질환 감소\nD) 생애주기별 건강관리와 의료보장성 강화",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "건강수명 연장과 건강 형평성 제고",
+    "original_question": "우리나라 제4차 국민건강증진종합계획 (HealthPlan2020)의 총괄 목표는?"
+  },
+  {
+    "id": 137,
+    "instruction": "아래 선택지 4개를 비교 분석하시오. 각 선택지에 대해 (1) 핵심 내용 요약, (2) 정답 여부와 근거를 불릿 형식으로 작성하시오.\n\n밑줄 친 ‘그’에 대한 설명으로 옳은 것은? 그가 왕에게 아뢰었다. “삼교는 솥의 발과 같아서 하나라도 없어서는 안 됩니다. 지금 유교와 불교는 모두 흥하는 데도교는 아직 번성하지 않으니, 소위 천하의 도술(道術)을 갖추었다고 할 수 없습니다.엎드려 청하오니 당에 사신을 보내도교를 구해와서 나라 사람들을 가르치게 하소서.”－삼국사기－\nA) 당나라와 동맹을 체결하였다.\nB) 천리장성의 축조를 맡아 수행하였다.\nC) 수나라의 군대를 살 수에서 격퇴하였다.\nD) 남진 정책을 추진하여 한성을 점령하였다.",
+    "input": "",
+    "category": "Korean History",
+    "config": "Korean-History",
+    "template_id": "compare_options",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 0,
+      "N": 4,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "천리장성의 축조를 맡아 수행하였다.",
+    "original_question": "밑줄 친 ‘그’에 대한 설명으로 옳은 것은? 그가 왕에게 아뢰었다. “삼교는 솥의 발과 같아서 하나라도 없어서는 안 됩니다. 지금 유교와 불교는 모두 흥하는 데도교는 아직 번성하지 않으니, 소위 천하의 도술(道術)을 갖추었다고 할 수 없습니다.엎드려 청하오니 당에 사신을 보내도교를 구해와서 나라 사람들을 가르치게 하소서.”－삼국사기－"
+  },
+  {
+    "id": 138,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: TCP/IP 응용 프로토콜이 아닌 것은?\nA) SMTP(Simple Mail Transfer Protocol)\nB) CMIP(Common Management Information Protocol)\nC) TFTP(Trivial File Transfer Protocol)\nD) SNMP(Simple Network Management Protocol)\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "B",
+    "gold_text": "CMIP(Common Management Information Protocol)",
+    "original_question": "TCP/IP 응용 프로토콜이 아닌 것은?"
+  },
+  {
+    "id": 139,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n최근 소년범죄의 일반적 특징으로 옳은 것은?\nA) 13세 이하의 범죄자가 가장 많다.\nB) 재산범죄가 폭력범죄보다 많다.\nC) 우발적인 원인보다 보복적인 원인이 많다.\nD) 최근 10년간 발생건수가 증가하는 추세이다.",
+    "input": "",
+    "category": "Law",
+    "config": "Law",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "재산범죄가 폭력범죄보다 많다.",
+    "original_question": "최근 소년범죄의 일반적 특징으로 옳은 것은?"
+  },
+  {
+    "id": 140,
+    "instruction": "다음 문제에 대해 전문가 수준의 분석을 JSON 형식으로 출력하시오.\n\n문제: 우리나라 국민건강보험제도의 유형으로 옳은 것은?\nA) 변이형\nB) 현금 배상형\nC) 관리 의료형\nD) 제3자 지불제형\n\nJSON 필드: \"answer\"(정답 알파벳), \"confidence\"(상/중/하), \"reasoning\"(근거 3가지 배열), \"wrong_options\"(오답과 이유 객체 3개)",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "expert_json",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "json"
+    },
+    "gold_answer": "D",
+    "gold_text": "제3자 지불제형",
+    "original_question": "우리나라 국민건강보험제도의 유형으로 옳은 것은?"
+  },
+  {
+    "id": 141,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 비례층화표본표집의 특징을 올바르게 설명한 것은?\nA) 각층의 인구를 하나의 소규모 모집단으로 간주하고, 각층의 모집단 인구규모에 비례하여 표집한다.\nB) 지역 또는 연령분포에 따라 조사대상인구를 저울질한다.\nC) 각 층별로 표집은 하되 무작위로 조사대상자를 선정한다.\nD) 각층의 모집단인구에 연령에 따라 각기 상이한 표본 표집률을 적용한다.",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "각층의 모집단인구에 연령에 따라 각기 상이한 표본 표집률을 적용한다.",
+    "original_question": "비례층화표본표집의 특징을 올바르게 설명한 것은?"
+  },
+  {
+    "id": 142,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n일반적인 프린터 스풀 디렉토리의 경로로 알맞은 것은?\nA) ~/spool/lpd/lp\nB) /usr/spool/lpd/lp\nC) /etc/spool/lpd/lp\nD) /var/spool/lpd/lp",
+    "input": "",
+    "category": "Computer Science",
+    "config": "Computer-Science",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "/var/spool/lpd/lp",
+    "original_question": "일반적인 프린터 스풀 디렉토리의 경로로 알맞은 것은?"
+  },
+  {
+    "id": 143,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 늦가을 얼음이 얼기 전이나 이른 봄에 낙엽과수에 깍지벌레나 응애류의 월동충을 방제하는데 주로 사용되는 약제는 ?\n[선택지] A) 석회유황합제 / B) 기계유 유제 / C) 메치온유제(수푸라사이드) / D) 파라치온 유제\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Biology",
+    "config": "Biology",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "B",
+    "gold_text": "기계유 유제",
+    "original_question": "늦가을 얼음이 얼기 전이나 이른 봄에 낙엽과수에 깍지벌레나 응애류의 월동충을 방제하는데 주로 사용되는 약제는 ?"
+  },
+  {
+    "id": 144,
+    "instruction": "다음 질문에 짧게 답하시오. 정답 1개와 핵심 근거 2가지만 제시할 것. 불필요한 설명은 하지 마시오.\n\n부가가치세법 상국 내에 사업장이 있는 사업자가 행하는 재화 또는 용역의 공급에 대한 영세율 적용과 관련한 설명으로 옳지 않은 것은?\nA) 내국물품을 외국으로 반출하는 것에 대해서는 영세율이 적용 된다.\nB) 국외에서 공급하는 용역에 대해서는 영세율이 적용된 다 .\nC) 항공기에 의하여 여객을 국내에서 국외로 수송하는 것에 대해서는 영세율이 적용되지 않는다 .\nD) 외화를 획득하기 위한 것으로 서 우 리나라에 상주 하 는 국 제연합과 이에 준하는 국제기구 (우리나라가 당사국인 조약과 그밖의 국내법령에 따라 특권과 면제를 부여 받을 수 있는 경우에 한 함)에 재화 또는 용역을 공급하는 것에 대해서는 영세율을 적용한 다 .",
+    "input": "",
+    "category": "Taxation",
+    "config": "Taxation",
+    "template_id": "brief_answer",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 0,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 2,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "항공기에 의하여 여객을 국내에서 국외로 수송하는 것에 대해서는 영세율이 적용되지 않는다 .",
+    "original_question": "부가가치세법 상국 내에 사업장이 있는 사업자가 행하는 재화 또는 용역의 공급에 대한 영세율 적용과 관련한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 145,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 한국간호사 윤리강령의 항목에 대한 설명으로 옳은 것은?\n선택지:\nA) 건강환경 구현－간호사는 건강을 위협하는 사회적 유해환경, 재해, 생태계의 오염으로부터 간호대상자를 보호하고, 건강한 환경을 보전․ 유지하는 데에 참여한다.\nB) 전문적 활동 － 간호사는 간호 수준의 향상과 근거기반 실무를 위한 교육과 훈련에 참여하고, 간호표준 개발 및 연구에 기여한다.\nC) 대상자 보호－간호사는 간호의 전 과정에서 인간의 존엄과 가치, 개인의 안전을 우선하여야 하며, 위험을 최소화하기 위한 조치를 취한다.\nD) 취약한 대상자 보호－간호사는 인간 생명의 존엄성과 안전에 위배되는 생명과학기술을 이용한 시술로부터 간호 대상자를 보호한다.",
+    "input": "",
+    "category": "Health",
+    "config": "Health",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "A",
+    "gold_text": "건강환경 구현－간호사는 건강을 위협하는 사회적 유해환경, 재해, 생태계의 오염으로부터 간호대상자를 보호하고, 건강한 환경을 보전․ 유지하는 데에 참여한다.",
+    "original_question": "한국간호사 윤리강령의 항목에 대한 설명으로 옳은 것은?"
+  },
+  {
+    "id": 146,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n한 콜 택시회사는 고객이 전화를 한 뒤 요청한 곳에 택시가 도착하기까지의 소요시간을 알아보기 위해 100번의 전화요청에 대해 소요시간을 조사했다. 그결과 표본평균은 13.3분이었고, 표준편차는 4.2분이었다. 소요시간이 정규 분포를 따른다고 가정하고 모평균에 대한 95% 양측신뢰구간을 구하면? (단, p(z＞1.645) = 0.05, p(z＞1.96) = 0.025, p(z＞2.325) = 0.01, p(z＞2.575) = 0.005 이다.)\nA) 13.3 戎 0.08\nB) 13.3 戎 0.42\nC) 13.3 戎 0.69\nD) 13.3 戎 0.82",
+    "input": "",
+    "category": "Social Welfare",
+    "config": "Social-Welfare",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "13.3 戎 0.82",
+    "original_question": "한 콜 택시회사는 고객이 전화를 한 뒤 요청한 곳에 택시가 도착하기까지의 소요시간을 알아보기 위해 100번의 전화요청에 대해 소요시간을 조사했다. 그결과 표본평균은 13.3분이었고, 표준편차는 4.2분이었다. 소요시간이 정규 분포를 따른다고 가정하고 모평균에 대한 95% 양측신뢰구간을 구하면? (단, p(z＞1.645) = 0.05, p(z＞1.96) = 0.025, p(z＞2.325) = 0.01, p(z＞2.575) = 0.005 이다.)"
+  },
+  {
+    "id": 147,
+    "instruction": "다음 문제의 정답을 도출하는 과정을 5단계로 나누어 번호를 매겨 설명하시오. 각 단계는 2문장 이내로 간결하게 작성할 것.\n\n경제활동 참가율은 80%이고 고용률이 60%인 국가의 실업률은?\nA) 10%\nB) 15%\nC) 20%\nD) 25%",
+    "input": "",
+    "category": "Political Science and Sociology",
+    "config": "Political-Science-and-Sociology",
+    "template_id": "numbered_steps",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": 5,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "25%",
+    "original_question": "경제활동 참가율은 80%이고 고용률이 60%인 국가의 실업률은?"
+  },
+  {
+    "id": 148,
+    "instruction": "아래 질문의 각 선택지(A~D)에 대해 옳고 그름을 판단하고, 표 형식으로 정리하시오. 각 판단은 한 문장으로 간결하게 작성할 것.\n\n질문: 정보이용자의 의사결정에 유용한 정보를 제공하기 위해 회계정보가 갖추어야 할 질적특성에 관한 설명으로 옳지 않은 것은?\nA) 회계정보가 갖추어야 할 가장 중요한 질적특성은 목적적합성과 신뢰성이다.\nB) 일반적으로 인정되는 회계원칙에 따라 재무제표를 작성하면 회계정보의 기업실체간 비교 가능성이 높아진다.\nC) 회계정보의 질적특성은 비용과 효익, 그리고 회계항목의 성격 및 크기의 중요성 등 제약 요인이 고려되어야 한다.\nD) 회계정보의 목적적합성과 신뢰성을 높일 수 있는 대체적방법이 있더라도 비교가능성을 저하시킨다면 그러한 회계정책은 선택되어서는 안된다.",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "concise_table",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 0,
+      "N": null,
+      "outfmt": "text"
+    },
+    "gold_answer": "D",
+    "gold_text": "회계정보의 목적적합성과 신뢰성을 높일 수 있는 대체적방법이 있더라도 비교가능성을 저하시킨다면 그러한 회계정책은 선택되어서는 안된다.",
+    "original_question": "정보이용자의 의사결정에 유용한 정보를 제공하기 위해 회계정보가 갖추어야 할 질적특성에 관한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 149,
+    "instruction": "다음 문제를 분석하시오. 출력 형식을 반드시 지킬 것.\n\n[문제] 중소기업진흥에 관한 법령상 중소벤처기업진흥채권(이하 '채권'이라 함)에 관한 설명으로 옳지 않은 것은?\n[선택지] A) 중소벤처기업진흥공단은 이사회의 의결을 거쳐 중소벤처기업부장관의 승인을 받아 중소벤처기업창업 및 진흥기금의 부담으로 채권을 발행할 수 있다. / B) 채권의 발행액은 적립된 중소벤처기업창업 및 진흥기금의 20배를 초과할 수 없다. / C) 채권은 기명식으로 하되, 응모자나 소지인이 청구하는 경우에는 무기명식으로 할 수 있다. / D) 채권의 소멸시효는 상환일부터 기산하여 원금은 5년, 이자는 2년으로 완성된다.\n\n출력 형식:\n1) 정답: (A/B/C/D 중 하나)\n2) 핵심 근거: (2문장 이내)\n3) 오답 분석: 나머지 3개 선택지가 틀린 이유를 각각 1문장으로\n4) 관련 개념: (핵심 용어 2개를 간단히 정의)",
+    "input": "",
+    "category": "Management",
+    "config": "Management",
+    "template_id": "structured_analysis",
+    "constraint_density": 3,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 1,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "text"
+    },
+    "gold_answer": "C",
+    "gold_text": "채권은 기명식으로 하되, 응모자나 소지인이 청구하는 경우에는 무기명식으로 할 수 있다.",
+    "original_question": "중소기업진흥에 관한 법령상 중소벤처기업진흥채권(이하 '채권'이라 함)에 관한 설명으로 옳지 않은 것은?"
+  },
+  {
+    "id": 150,
+    "instruction": "다음 질문에 대해 정답을 먼저 제시하고, 그 이유를 3가지 불릿 포인트로 설명하시오.\n\n질문: 슈크로오스(C12H22O11) 684g 을 물에 녹여 전체부피를 4.0L 로 만들었을 때 이 용액의 몰농도(M)는?\n선택지:\nA) 0.25\nB) 0.50\nC) 0.75\nD) 1.00",
+    "input": "",
+    "category": "Chemistry",
+    "config": "Chemistry",
+    "template_id": "explain_bullets",
+    "constraint_density": 2,
+    "signals": {
+      "f_fmt": 1,
+      "f_conc": 0,
+      "f_fact": 1,
+      "N": 3,
+      "outfmt": "bullets"
+    },
+    "gold_answer": "B",
+    "gold_text": "0.50",
+    "original_question": "슈크로오스(C12H22O11) 684g 을 물에 녹여 전체부피를 4.0L 로 만들었을 때 이 용액의 몰농도(M)는?"
+  }
+]

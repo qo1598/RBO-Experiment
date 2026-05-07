@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.err
+*_log.txt
+*_err.txt
+
+# API keys / secrets
+.env
+*.env
+credentials.json
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large model files
+*.gguf
+*.bin
+*.safetensors
